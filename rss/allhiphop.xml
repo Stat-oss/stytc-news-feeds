@@ -13,7 +13,7 @@
 	<atom:link href="https://allhiphop.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://allhiphop.com/</link>
 	<description>Hip Hop Culture Without Boundaries</description>
-	<lastBuildDate>Thu, 10 Dec 2026 06:58:39 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 10 Dec 2026 17:05:50 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -29,702 +29,821 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">192290558</site>	<item>
-		<title>Snoop Dogg Won&#8217;t Perform At AEW Revolution After Cousin Mercedes Moné Fuels Reunion Talk</title>
-		<link>https://allhiphop.com/news/snoop-dogg-aew-revolution-mercedes-mone-no-performance/</link>
-					<comments>https://allhiphop.com/news/snoop-dogg-aew-revolution-mercedes-mone-no-performance/#respond</comments>
+		<title>Universal Music Publishing Targets Anthropic CEO Again In $3 Billion Copyright Fight</title>
+		<link>https://allhiphop.com/news/universal-music-publishing-targets-anthropic-ceo-again-in-3-billion-copyright-fight/</link>
+					<comments>https://allhiphop.com/news/universal-music-publishing-targets-anthropic-ceo-again-in-3-billion-copyright-fight/#respond</comments>
 		
 		<dc:creator><![CDATA[Nolan Strong]]></dc:creator>
-		<pubDate>Thu, 10 Dec 2026 11:30:00 +0000</pubDate>
+		<pubDate>Fri, 11 Dec 2026 04:45:00 +0000</pubDate>
 				<category><![CDATA[News]]></category>
-		<category><![CDATA[AEW]]></category>
+		<category><![CDATA[anthropic]]></category>
 		<category><![CDATA[Hip-Hop News]]></category>
 		<category><![CDATA[Rap News]]></category>
-		<category><![CDATA[Snoop Dogg]]></category>
-		<category><![CDATA[WWE]]></category>
-		<guid isPermaLink="false">https://allhiphop.com/?p=6170231</guid>
+		<category><![CDATA[Universal Music Publishing Group]]></category>
+		<guid isPermaLink="false">https://allhiphop.com/?p=6170288</guid>
 
-					<description><![CDATA[Snoop Dogg's team cites a film commitment after an Instagram post stirs talk of a reunion with Mercedes Moné at SoFi Stadium.]]></description>
+					<description><![CDATA[Universal Music Publishing Group renews claims against Anthropic's CEO and cites Hip-Hop hits in its $3 billion legal battle.]]></description>
 										<content:encoded><![CDATA[
-<p class="wp-block-paragraph"><a href="https://allhiphop.com/tag/snoop-dogg/">Snoop Dogg</a> promoted All Elite Wrestling&#8217;s April show on Instagram but his team says he won&#8217;t perform at SoFi Stadium. His cousin Mercedes Moné, the AEW women&#8217;s world champion, responded on X after he shared the flyer for the April 10 event in Inglewood, California.</p>
+<p class="wp-block-paragraph"><a href="https://allhiphop.com/tag/universal-music-publishing-group/">Universal Music Publishing Group</a> wants Anthropic&#8217;s CEO back in the firing line of a lawsuit involving more than 20,000 songs.</p>
 
 
 
-<p class="wp-block-paragraph">Fans wondered whether the cousins would team up again after Snoop performed her WrestleMania entrance music a decade ago. When <a href="https://www.tmz.com/2026/12/09/snoop-dogg-will-not-perform-at-aew-revolution/">TMZ</a> asked Snoop&#8217;s representatives about the possibility, they said he was busy filming a biopic.</p>
+<p class="wp-block-paragraph">The publisher joined Concord and ABKCO in filing a revised federal complaint on December 4 in California that expands their allegations against the company behind the Claude chatbot and its co-founders Dario Amodei and Benjamin Mann.</p>
 
 
 
-<p class="wp-block-paragraph">The representatives didn&#8217;t name the movie, and in November Snoop had already marked his last day on the set of the Universal Pictures film about his life. &#8220;Last day of bio pic shoot on set with big bro,&#8221; he wrote alongside a photograph in <a href="https://allhiphop.com/news/snoop-dogg-wraps-up-filming-of-highly-anticipated-biopic-shoot/">his update from the set</a>. Universal has set August 6, 2027, for the theatrical release of <em>Snoop</em>, with <em>Outer Banks</em> actor Jonathan Daviss playing the rapper.</p>
+<p class="wp-block-paragraph">U.S. District Judge Eumi K. Lee dismissed the direct copyright infringement claim against Amodei at a November 4 hearing but allowed the publishers to try again.</p>
 
 
 
-<p class="wp-block-paragraph">When WWE inducted Snoop into the celebrity wing of its Hall of Fame in 2016, he spoke about the wrestler his cousin had become. He recalled taking her backstage at WrestleMania in 2008 when she was still a teenager. Eight years later, he saw her face on the side of AT&amp;T Stadium in Texas, where she&#8217;d wrestle under the name Sasha Banks.</p>
+<p class="wp-block-paragraph">Their lawyers now contend Amodei worked directly with Mann to acquire millions of books from unauthorized online libraries, and that he &#8220;personally participated in torrenting, copying, and exploiting the contents of LibGen.&#8221;</p>
 
 
 
-<p class="wp-block-paragraph">The night after his induction, Snoop rapped as Banks made her way to the ring for a WWE women&#8217;s championship match. Charlotte Flair beat Banks and Becky Lynch that night by making Lynch submit.</p>
+<p class="wp-block-paragraph">In their new complaint, the publishers cite Anthropic&#8217;s own records to show how they believe the company trained its chatbot to reproduce copyrighted lyrics.</p>
+
+
+
+<p class="wp-block-paragraph">The records allegedly show people involved in refining the technology testing it on material from songs including 50 Cent&#8217;s &#8220;In Da Club&#8221; and Sir Mix-a-Lot&#8217;s &#8220;Baby Got Back.&#8221;</p>
+
+
+
+<p class="wp-block-paragraph">The lawsuit also describes an instance when a reviewer asked the chatbot to turn lyrics from Beyoncé&#8217;s &#8220;Listen&#8221; into something resembling Eminem&#8217;s work.</p>
+
+
+
+<p class="wp-block-paragraph">The publishers say the people assessing Claude&#8217;s answers rewarded the system when it correctly reproduced copyrighted lyrics.</p>
+
+
+
+<p class="wp-block-paragraph">Anthropic previously argued the companies had not identified examples of Claude reproducing any of the 20,517 compositions listed in their second lawsuit.</p>
+
+
+
+<p class="wp-block-paragraph">To support their allegations about Claude&#8217;s later output, the publishers cite an October 2, 2023, interaction from the period covered by the first lawsuit in which the chatbot allegedly supplied lyrics to Sam Cooke&#8217;s &#8220;Cupid.&#8221;</p>
+
+
+
+<p class="wp-block-paragraph">The publishers want damages of up to $150,000 for each copyrighted work, making the potential award more than $3 billion.</p>
+
+
+
+<p class="wp-block-paragraph">Lee wrote in November that the prior briefing &#8220;does not accurately present the issue that the Court must decide&#8221; on the plausibility of the output claims.</p>
+
+
+
+<p class="wp-block-paragraph">The music companies filed their first lawsuit against Anthropic in 2023, alleging infringements involving 499 songs.</p>
+
+
+
+<p class="wp-block-paragraph">Their expanded claims come as other publishers, including Sony Music Publishing and Warner Chappell, have <a href="https://allhiphop.com/news/anthropic-faces-multi-billion-dollar-lawsuit-from-sony-warner-chappell-in-latest-war-over-ai/">taken legal action</a> over the use of their catalogs by the same AI company.</p>
+
+
+
+<p class="wp-block-paragraph">Anthropic and its co-founders are due to respond to the new complaint by January 11, 2027.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://allhiphop.com/news/universal-music-publishing-targets-anthropic-ceo-again-in-3-billion-copyright-fight/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">6170288</post-id>		<enclosure url="https://allhiphop.com/wp-content/uploads/2026/12/Dario-Amodei-INSTAR-56052475-1200x675.jpg" length="82548" type="image/jpeg" />
+		<media:content url="https://allhiphop.com/wp-content/uploads/2026/12/Dario-Amodei-INSTAR-56052475-1200x675.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
+		<media:thumbnail url="https://allhiphop.com/wp-content/uploads/2026/12/Dario-Amodei-INSTAR-56052475-400x225.jpg" width="400" height="225" />
+	</item>
+		<item>
+		<title>King Moore, 11, Helps Finance Houston Christmas Movie Headed To BET</title>
+		<link>https://allhiphop.com/news/king-moore-houston-christmas-movie-bet/</link>
+					<comments>https://allhiphop.com/news/king-moore-houston-christmas-movie-bet/#respond</comments>
+		
+		<dc:creator><![CDATA[Mike Winslow]]></dc:creator>
+		<pubDate>Fri, 11 Dec 2026 04:30:00 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[BET]]></category>
+		<category><![CDATA[Hip-Hop News]]></category>
+		<category><![CDATA[Johnny Dang]]></category>
+		<category><![CDATA[King Moore]]></category>
+		<category><![CDATA[Paul Wall]]></category>
+		<category><![CDATA[Rap News]]></category>
+		<guid isPermaLink="false">https://allhiphop.com/?p=6170169</guid>
+
+					<description><![CDATA[King Moore stars in a Christmas comedy he helped finance on a roughly $10,000 budget, with cameos from Paul Wall and Johnny Dang.]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph"><a href="https://allhiphop.com/tag/king-moore/">King Moore</a> helped pay for the Houston comedy that BET will premiere on December 24. The 11-year-old rapper stars in <em>Naughty or Nice</em> and shares an executive producer credit with his parents, Ivette and Verlin Moore.</p>
+
+
+
+<p class="wp-block-paragraph">&#8220;Being an executive producer made this experience even more special because I got to help bring the movie to life,&#8221; Moore said in <a href="https://www.paramountpressexpress.com/bet/releases/?view=113688-bet-to-premiere-holiday-comedy-naughty-or-nice-from-kaymouche-productions-starring-11-year-old-entertainer-and-executive-producer-king-moore-on-christ">BET&#8217;s announcement</a>. Kayla Walker and Justin &#8220;Mouche&#8221; Carmouche wrote and directed the movie on a budget of about $10,000. Walker and Carmouche founded Kaymouche Productions in 2024, and BET picked up their first feature for national television.</p>
+
+
+
+<p class="wp-block-paragraph">The cash that sets the story in motion is about 10 times what the filmmakers spent to make the movie. Moore plays Jamal, a 10-year-old who&#8217;s worried about what Christmas will look like for his family. He and his three friends find $100,000 in an abandoned house and set off across Houston to spend it.</p>
+
+
+
+<p class="wp-block-paragraph">Jacob Ingram, Kazuki Jalal and Cadence Wanza play Jamal&#8217;s three friends, PJ, Zach and Kyrie. A drug dealer named Church comes looking for his money after the boys have spent much of it. With their families in danger, the boys set traps for Church, a nod to <em>Home Alone</em>, one of the directors&#8217; inspirations.</p>
+
+
+
+<p class="wp-block-paragraph">The filmmakers also looked to <em>Friday</em> for its humor, and their comedy features cameos by Houston rapper Paul Wall and jeweler Johnny Dang.</p>
 
 
 
 <figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
-<iframe class="youtube-player" title="YouTube video player" width="800" height="450" src="https://www.youtube.com/embed/u4Y188Zl8bw?version=3&#038;rel=1&#038;showsearch=0&#038;showinfo=1&#038;iv_load_policy=1&#038;fs=1&#038;hl=en-US&#038;autohide=2&#038;wmode=transparent" allowfullscreen="true" style="border:0;" sandbox="allow-scripts allow-same-origin allow-popups allow-presentation allow-popups-to-escape-sandbox"></iframe>
+<iframe class="youtube-player" title="YouTube video player" width="800" height="450" src="https://www.youtube.com/embed/09afE4Gpojk?version=3&#038;rel=1&#038;showsearch=0&#038;showinfo=1&#038;iv_load_policy=1&#038;fs=1&#038;hl=en-US&#038;autohide=2&#038;wmode=transparent" allowfullscreen="true" style="border:0;" sandbox="allow-scripts allow-same-origin allow-popups allow-presentation allow-popups-to-escape-sandbox"></iframe>
 </div></figure>
 
 
 
-<p class="wp-block-paragraph">Snoop later stepped into the ring himself on a 2021 episode of AEW&#8217;s <em>Dynamite</em>, climbing to the top rope and landing a splash on wrestler Serpentico. At WrestleMania 39 in 2023, he co-hosted the event at SoFi Stadium and hit wrestler The Miz with a People&#8217;s Elbow.</p>
+<p class="wp-block-paragraph">Moore&#8217;s parents had a hand in his music career long before they shared a film credit with him. His father <a href="https://www.prnewswire.com/news-releases/the-journey-of-king-moore-from-a-toddler-with-a-dream-to-the-big-stage-302462793.html">recalled</a> what happened when Moore first asked about performing at age three: &#8220;I told him to come back in two years if he still felt the same.&#8221; When Moore asked again at five, his mother left her job to help him train, according to the family&#8217;s account.</p>
 
 
 
-<p class="wp-block-paragraph">The April show will be <a href="https://www.allelitewrestling.com/news/sofi-stadium-in-los-angeles-to-host-aew-revolution-presented-by-upper-deck">AEW</a>&#8216;s first at SoFi and the first time the company has booked a stadium for <em>Revolution</em>. Tickets for the Inglewood show go on sale to the general public December 21 at 10 a.m. Pacific time. &#8220;We look forward to next year&#8217;s event in LA at SoFi Stadium becoming the biggest AEW Revolution in history,&#8221; AEW chief executive Tony Khan said.</p>
+<p class="wp-block-paragraph">Moore was seven when he released <a href="https://allhiphop.com/music/7-year-old-king-moores-new-single-pen-game-is-heating-up/">&#8220;Pen Game,&#8221;</a> a track produced by KZZ Lifestyle and Banger Committee. Two years later he performed it on <em>America&#8217;s Got Talent</em> and got a standing ovation from all four judges. His early training included piano lessons, and he played the instrument on &#8220;Starlight&#8221; for musician Chris Redding&#8217;s album <em>Unspoken Psalms</em>.</p>
 ]]></content:encoded>
 					
-					<wfw:commentRss>https://allhiphop.com/news/snoop-dogg-aew-revolution-mercedes-mone-no-performance/feed/</wfw:commentRss>
+					<wfw:commentRss>https://allhiphop.com/news/king-moore-houston-christmas-movie-bet/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
-		<post-id xmlns="com-wordpress:feed-additions:1">6170231</post-id>		<enclosure url="https://allhiphop.com/wp-content/uploads/2025/10/Snoop-Dogg-6-1200x675.png" length="1082804" type="image/png" />
-		<media:content url="https://allhiphop.com/wp-content/uploads/2025/10/Snoop-Dogg-6-1200x675.png" medium="image" type="image/png" width="1200" height="675" />
-		<media:thumbnail url="https://allhiphop.com/wp-content/uploads/2025/10/Snoop-Dogg-6-400x225.png" width="400" height="225" />
+		<post-id xmlns="com-wordpress:feed-additions:1">6170169</post-id>		<enclosure url="https://allhiphop.com/wp-content/uploads/2026/12/King-Moore-55633803-1200x675.jpg" length="110475" type="image/jpeg" />
+		<media:content url="https://allhiphop.com/wp-content/uploads/2026/12/King-Moore-55633803-1200x675.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
+		<media:thumbnail url="https://allhiphop.com/wp-content/uploads/2026/12/King-Moore-55633803-400x225.jpg" width="400" height="225" />
 	</item>
 		<item>
-		<title>EXCLUSIVE: Diddy&#8217;s Former Stylist Fights Bid To Tie Abuse Trial To Rapper&#8217;s Prison Release</title>
-		<link>https://allhiphop.com/news/diddy-deonte-nash-civil-trial-prison-release/</link>
-					<comments>https://allhiphop.com/news/diddy-deonte-nash-civil-trial-prison-release/#respond</comments>
+		<title>SNIPES Brings Sneaker Culture To The Hip Hop Museum With New Bronx Flagship</title>
+		<link>https://allhiphop.com/news/snipes-brings-sneaker-culture-to-the-hip-hop-museum-with-new-bronx-flagship/</link>
+					<comments>https://allhiphop.com/news/snipes-brings-sneaker-culture-to-the-hip-hop-museum-with-new-bronx-flagship/#respond</comments>
 		
 		<dc:creator><![CDATA[Nolan Strong]]></dc:creator>
-		<pubDate>Thu, 10 Dec 2026 11:00:00 +0000</pubDate>
-				<category><![CDATA[Exclusives]]></category>
-		<category><![CDATA[News]]></category>
-		<category><![CDATA[Diddy]]></category>
+		<pubDate>Fri, 11 Dec 2026 04:15:00 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Bronx]]></category>
 		<category><![CDATA[Hip-Hop News]]></category>
 		<category><![CDATA[Rap News]]></category>
-		<guid isPermaLink="false">https://allhiphop.com/?p=6170185</guid>
+		<category><![CDATA[Rocky Bucano]]></category>
+		<category><![CDATA[Snipes]]></category>
+		<category><![CDATA[The Hip-Hop Museum]]></category>
+		<guid isPermaLink="false">https://allhiphop.com/?p=6170407</guid>
 
-					<description><![CDATA[Deonte Nash asks for 90 days to prepare his civil abuse case against Diddy and challenges the defense's bid for six months.]]></description>
+					<description><![CDATA[SNIPES opens its Bronx Point flagship next week as the new retail partner of The Hip Hop Museum ahead of its 2027 debut.]]></description>
 										<content:encoded><![CDATA[
-<p class="wp-block-paragraph"><a href="https://allhiphop.com/tag/diddy/">Diddy</a>&#8216;s former stylist Deonte Nash wants a jury to hear his abuse case without waiting for the rapper to leave prison. In a December 9 filing in Los Angeles, Nash opposed a six-month delay but asked for another 90 days to prepare his case against Diddy. Nash&#8217;s lawyers noted that the defense also offered three months as an alternative.</p>
+<p class="wp-block-paragraph">SNIPES is putting its sneakers alongside Hip-Hop history with a flagship store connected to the culture&#8217;s future museum. The streetwear retailer is now the official retail partner of The Hip Hop Museum and will open its Bronx Point location Thursday, December 17.</p>
 
 
 
-<p class="wp-block-paragraph">&#8220;First, Defendants cite no order or authority holding that this civil trial must wait until Mr. Combs is released,&#8221; Nash&#8217;s lawyers wrote. They argued that the court can arrange for Diddy to answer questions under oath and participate in the trial while he&#8217;s in custody.</p>
+<p class="wp-block-paragraph">The museum&#8217;s founder and CEO <a href="https://allhiphop.com/tag/rocky-bucano/">Rocky Bucano</a> said the arrival of SNIPES acknowledges the people who made Hip-Hop a worldwide phenomenon. &#8220;Our museum honors the culture where it all began, and SNIPES has shown up for the people and neighborhoods that keep it alive,&#8221; Bucano said in the retailer&#8217;s <a href="https://www.prnewswire.com/news-releases/snipes-to-open-its-newest-store-in-the-borough-that-birthed-hip-hop-kicking-off-its-official-partnership-with-the-hip-hop-museum-302963503.html">announcement</a>.</p>
 
 
 
-<p class="wp-block-paragraph">Nash had <a href="https://allhiphop.com/news/exclusive-diddy-faces-possible-prison-deposition-as-former-stylist-seeks-trial-delay/">already asked for a September 2027 trial</a> when the defense filed its own motion on November 25. According to Nash&#8217;s filing, the defense cited February 6, 2028, as the date Diddy would be eligible for release. Nash&#8217;s attorneys pointed out that even six months beyond the current June 28, 2027, trial date wouldn&#8217;t take the case into 2028.</p>
+<p class="wp-block-paragraph">That partnership will take shape inside an 8,500-square-foot location at 577 Exterior Street, five blocks from Yankee Stadium in the South Bronx. The interior incorporates features inspired by the shapes of speakers and the visual patterns associated with sound.</p>
 
 
 
-<p class="wp-block-paragraph">Nash said he needs records from the defendants before his attorneys can question witnesses about his work for Diddy and his businesses from 2007 to 2018. His attorneys sent written requests to all six defendants on October 6 and received objections and incomplete answers on November 18, according to the filing. Nash&#8217;s attorneys estimated that the defendants could provide the documents and answers still missing within 30 to 45 days.</p>
-
-
-
-<p class="wp-block-paragraph">Nash styled Diddy and singer Cassie Ventura and later testified in Diddy&#8217;s New York criminal trial about abuse he said he witnessed against Ventura. In September 2025, Nash filed his own lawsuit in California state court accusing Diddy of threatening him and subjecting him to physical and sexual abuse. The defendants denied wrongdoing and moved the case to federal court that November.</p>
-
-
-
-<p class="wp-block-paragraph">&#8220;It&#8217;s not about money. It&#8217;s about making myself feel whole and I can do it,&#8221; Nash told <a href="https://www.cbsnews.com/news/former-stylist-sean-diddy-combs-lawsuit/"><em>CBS Mornings</em></a> about his decision to sue.</p>
+<p class="wp-block-paragraph">The design extends to walls painted by graffiti artists Kunle Martins, known as Earsnot IRAK, and Jason REVOK, who worked directly inside the building. Nike, Jordan Brand, adidas, PUMA and New Era will have their own areas with programming and product releases.</p>
 
 
 
 <figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
-<iframe class="youtube-player" title="YouTube video player" width="800" height="450" src="https://www.youtube.com/embed/K5rUe8psJKw?version=3&#038;rel=1&#038;showsearch=0&#038;showinfo=1&#038;iv_load_policy=1&#038;fs=1&#038;hl=en-US&#038;autohide=2&#038;wmode=transparent" allowfullscreen="true" style="border:0;" sandbox="allow-scripts allow-same-origin allow-popups allow-presentation allow-popups-to-escape-sandbox"></iframe>
+<iframe class="youtube-player" title="YouTube video player" width="800" height="450" src="https://www.youtube.com/embed/avZW0ag-hkc?version=3&#038;rel=1&#038;showsearch=0&#038;showinfo=1&#038;iv_load_policy=1&#038;fs=1&#038;hl=en-US&#038;autohide=2&#038;wmode=transparent" allowfullscreen="true" style="border:0;" sandbox="allow-scripts allow-same-origin allow-popups allow-presentation allow-popups-to-escape-sandbox"></iframe>
 </div></figure>
 
 
 
-<p class="wp-block-paragraph">U.S. Magistrate Judge Pedro V. Castillo heard arguments December 8 on whether Nash can question Diddy in prison and reserved his decision. U.S. District Judge Maame Ewusi-Mensah Frimpong is due to hear the defense request to change the trial schedule on December 31.</p>
+<p class="wp-block-paragraph">The new location will eventually double as an entry point to the museum itself, with visitors able to pass directly into the institution&#8217;s gift shop once the exhibition facility opens in 2027. The museum and retailer also plan to develop events together, while the institution currently runs its Culture Lab in the Bronx from Wednesday through Saturday.</p>
+
+
+
+<p class="wp-block-paragraph">The institution has spent years raising money for the permanent home it&#8217;s building in the Bronx, including a <a href="https://allhiphop.com/news/what-nas-just-did-for-hip-hop-history-will-amaze-you/">$2 million commitment</a> made by rapper Nas and Resorts World New York City at its 2025 benefit gala. Its future exhibition space is part of the Bronx Point development on the Harlem River, which also includes 542 affordable housing units and a waterfront public park.</p>
+
+
+
+<p class="wp-block-paragraph">The December 17 celebration will feature performances by New York artists and an interactive tagging wall at a private evening event. The public opening weekend from December 18 through December 20 will include collaborations with its local community and brand partners.</p>
+
+
+
+<p class="wp-block-paragraph">The store will operate daily, with hours of 10 a.m. to 8 p.m. Monday through Saturday and 11 a.m. to 7 p.m. Sunday.</p>
 ]]></content:encoded>
 					
-					<wfw:commentRss>https://allhiphop.com/news/diddy-deonte-nash-civil-trial-prison-release/feed/</wfw:commentRss>
+					<wfw:commentRss>https://allhiphop.com/news/snipes-brings-sneaker-culture-to-the-hip-hop-museum-with-new-bronx-flagship/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
-		<post-id xmlns="com-wordpress:feed-additions:1">6170185</post-id>		<enclosure url="https://allhiphop.com/wp-content/uploads/2025/06/Diddy-3-1200x675.jpg" length="75025" type="image/jpeg" />
-		<media:content url="https://allhiphop.com/wp-content/uploads/2025/06/Diddy-3-1200x675.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
-		<media:thumbnail url="https://allhiphop.com/wp-content/uploads/2025/06/Diddy-3-400x225.jpg" width="400" height="225" />
+		<post-id xmlns="com-wordpress:feed-additions:1">6170407</post-id>		<enclosure url="https://allhiphop.com/wp-content/uploads/2026/12/Rocky-Bucano-INSTAR-55182977-1200x675.jpg" length="101257" type="image/jpeg" />
+		<media:content url="https://allhiphop.com/wp-content/uploads/2026/12/Rocky-Bucano-INSTAR-55182977-1200x675.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
+		<media:thumbnail url="https://allhiphop.com/wp-content/uploads/2026/12/Rocky-Bucano-INSTAR-55182977-400x225.jpg" width="400" height="225" />
 	</item>
 		<item>
-		<title>Queen Latifah Reaches Her First &#8216;Voice&#8217; Finale As Mia Knight Sings Aretha Franklin</title>
-		<link>https://allhiphop.com/news/queen-latifah-the-voice-finale-mia-knight-aretha-franklin/</link>
-					<comments>https://allhiphop.com/news/queen-latifah-the-voice-finale-mia-knight-aretha-franklin/#respond</comments>
+		<title>Paul Wall Gives Young Houston Artists A Stage At Johnny Dang&#8217;s Toy Drive</title>
+		<link>https://allhiphop.com/news/paul-wall-gives-young-houston-artists-a-stage-at-johnny-dangs-toy-drive/</link>
+					<comments>https://allhiphop.com/news/paul-wall-gives-young-houston-artists-a-stage-at-johnny-dangs-toy-drive/#respond</comments>
 		
 		<dc:creator><![CDATA[Nolan Strong]]></dc:creator>
-		<pubDate>Thu, 10 Dec 2026 10:00:00 +0000</pubDate>
+		<pubDate>Fri, 11 Dec 2026 04:00:00 +0000</pubDate>
 				<category><![CDATA[News]]></category>
-		<category><![CDATA[Aretha Franklin]]></category>
 		<category><![CDATA[Hip-Hop News]]></category>
-		<category><![CDATA[Queen Latifah]]></category>
+		<category><![CDATA[Johnny Dang]]></category>
+		<category><![CDATA[Paul Wall]]></category>
 		<category><![CDATA[Rap News]]></category>
-		<category><![CDATA[The Voice]]></category>
-		<guid isPermaLink="false">https://allhiphop.com/?p=6169819</guid>
+		<guid isPermaLink="false">https://allhiphop.com/?p=6169881</guid>
 
-					<description><![CDATA[Queen Latifah has one singer left on The Voice: Mia Knight, who reached the finale with the same song she sang at the Apollo.]]></description>
+					<description><![CDATA[Paul Wall and Johnny Dang invite Houston families to hear young performers, pick up toys and get free dental exams on Sunday.]]></description>
 										<content:encoded><![CDATA[
-<p class="wp-block-paragraph"><a href="https://allhiphop.com/tag/queen-latifah/">Queen Latifah</a> will head to her first finale as a coach on <em>The Voice</em> with 17-year-old singer Mia Knight representing her team. Viewers put the New Jersey singer in the final five after she revisited a song she&#8217;d performed at Harlem&#8217;s Apollo Theater.</p>
+<p class="wp-block-paragraph"><a href="https://allhiphop.com/tag/paul-wall/">Paul Wall</a> will share the stage with young Houston artists at the annual Christmas toy giveaway he hosts with jeweler Johnny Dang.</p>
 
 
 
-<p class="wp-block-paragraph">Knight was the only singer left on Latifah&#8217;s team when she sang Aretha Franklin&#8217;s &#8220;(You Make Me Feel Like) A Natural Woman&#8221; on December 7. <a href="https://www.instagram.com/nbcthevoice/p/DgrDytqFDVT/">NBC announced the finalists</a> after the vote, but Latifah gave Knight her verdict as soon as she finished singing.</p>
+<p class="wp-block-paragraph">The event runs from noon to 4 p.m. on Sunday, December 13, with a stage in the parking lot outside Dang&#8217;s store at 6224 Richmond Avenue.</p>
 
 
 
-<p class="wp-block-paragraph">&#8220;You nailed that song, baby. I felt your body with it. You were having fun with it. You just ate that,&#8221; Latifah told Knight.</p>
-
-
-<figure class="wp-embed-instagram" style="width:100%;max-width:540px;"><blockquote class="instagram-media" style="width:100%;" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/p/DgrDytqFDVT/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DgrDytqFDVT/">https://www.instagram.com/p/DgrDytqFDVT/</a></blockquote></figure>
-
-
-<p class="wp-block-paragraph">Knight was 14 when she sang the Franklin number at Amateur Night at the Apollo and reached the semifinals, according to her interview with the <a href="https://nypost.com/2026/11/21/entertainment/nj-teen-mia-knight-impresses-queen-latifah-on-nbcs-the-voice/">New York Post</a>. &#8220;I love covering old, very, very soulful songs,&#8221; Knight told the newspaper.</p>
+<p class="wp-block-paragraph">Paul Wall told <a href="https://www.youtube.com/watch?v=wWFP_kFEGFQ">Houston&#8217;s 97.9 The Box</a> he wants neighbors to bring their children, especially the families living in apartments near the shop.</p>
 
 
 
-<p class="wp-block-paragraph">Before she played the Apollo, Knight had opened for the Rockettes at Radio City Music Hall at age 10. At 12 she toured 50 cities singing lead in <em>Hits! The Musical</em>, which Dionne Warwick helped produce.</p>
+<p class="wp-block-paragraph">Dang said the stage gives families something to do together while they wait their turn for a gift.</p>
+
+
+
+<p class="wp-block-paragraph">&#8220;I love that we give the youth this platform to be able to come up there and perform,&#8221; Paul Wall said.</p>
+
+
+
+<p class="wp-block-paragraph">That invitation follows a lesson Paul Wall said he learned from Houston rap executive J.</p>
+
+
+
+<p class="wp-block-paragraph">Prince more than 25 years ago.</p>
+
+
+
+<p class="wp-block-paragraph">Prince taught him to look for opportunities to help his neighbors all year, and the rapper said he&#8217;s spent more than two decades doing community events with the station&#8217;s J-Mac.</p>
+
+
+
+<p class="wp-block-paragraph">During the pandemic, Paul Wall <a href="https://allhiphop.com/features/exclusive-paul-wall-talks-favorite-houston-artists-new-album-subculture/">told AllHipHop</a> why he switched from his customary back-to-school drive to collecting tablets by mail and in person.</p>
+
+
+
+<p class="wp-block-paragraph">His nieces were living with him when classes moved online, and he remembered the district&#8217;s online learning system crashing during the first week of school.</p>
+
+
+
+<p class="wp-block-paragraph">He said the district supplied a tablet and a hotspot, though a household could have several children online.</p>
+
+
+
+<p class="wp-block-paragraph">&#8220;If you got two or three kids in the house, you gon&#8217; pick and choose who goes to class that day?&#8221;</p>
+
+
+
+<p class="wp-block-paragraph">he asked.</p>
 
 
 
 <figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
-<iframe class="youtube-player" title="YouTube video player" width="800" height="450" src="https://www.youtube.com/embed/ObSLk1TGJvE?version=3&#038;rel=1&#038;showsearch=0&#038;showinfo=1&#038;iv_load_policy=1&#038;fs=1&#038;hl=en-US&#038;autohide=2&#038;wmode=transparent" allowfullscreen="true" style="border:0;" sandbox="allow-scripts allow-same-origin allow-popups allow-presentation allow-popups-to-escape-sandbox"></iframe>
+<iframe class="youtube-player" title="YouTube video player" width="800" height="450" src="https://www.youtube.com/embed/wWFP_kFEGFQ?version=3&#038;rel=1&#038;showsearch=0&#038;showinfo=1&#038;iv_load_policy=1&#038;fs=1&#038;hl=en-US&#038;autohide=2&#038;wmode=transparent" allowfullscreen="true" style="border:0;" sandbox="allow-scripts allow-same-origin allow-popups allow-presentation allow-popups-to-escape-sandbox"></iframe>
 </div></figure>
 
 
 
-<p class="wp-block-paragraph">Knight began auditioning for <em>The Voice</em> at 13 and didn&#8217;t expect any of the coaches to turn when she finally sang Sienna Spiro&#8217;s &#8220;You Stole the Show&#8221; for them. &#8220;I never really let the rejections get to me,&#8221; Knight told the Post about those early auditions. By the time she sang for Latifah, she&#8217;d practiced the song almost every day for months.</p>
+<p class="wp-block-paragraph">Dang traced his part in the giveaway to the Christmas gifts he sent children in the village in Vietnam where he grew up without electricity.</p>
 
 
 
-<p class="wp-block-paragraph">Coaches Kelly Clarkson and Riley Green both wanted Knight, but Latifah turned her chair first and used the show&#8217;s new first-in button to claim the singer for her team. &#8220;We&#8217;re both from Jersey, and she&#8217;s just had such a successful career and I look up to her,&#8221; Knight told <a href="https://deepestdream.com/mia-knight-talks-the-voice-songwriting-and-being-inspired-by-queen-latifah/">Deepest Dream</a> about Latifah.</p>
+<p class="wp-block-paragraph">After moving to Houston in 1996, he repaired jewelry at a flea market before he and Paul Wall went into business together making diamond grills.</p>
 
 
 
-<p class="wp-block-paragraph">Latifah later <a href="https://allhiphop.com/news/queen-latifah-says-the-voice-battle-cracked-her-ring/">paired Knight with Sophia Liano</a> on &#8220;Never Enough&#8221; from <em>The Greatest Showman</em>. She told both singers she&#8217;d cracked the stone in her ring during their duet and joked that a win would settle the debt. When she had to pick one of them to advance, she kept Knight.</p>
+<p class="wp-block-paragraph">&#8220;I feel like this is my home,&#8221; Dang said of Houston.</p>
 
 
 
-<p class="wp-block-paragraph">NBC&#8217;s finale airs December 14 at 9 p.m. Eastern, with Knight facing Clarkson&#8217;s Kyle Davis and Koumba Diallo, Green&#8217;s Joe Henley and Adam Levine&#8217;s Connor Closs.</p>
+<p class="wp-block-paragraph">Diamond Smiles Dental will offer free dental exams at the event, where families can also get free haircuts and food.</p>
+
+
+
+<p class="wp-block-paragraph">Kids can visit a slime station, play in a bounce house or see the kangaroo organizers say they&#8217;re bringing.</p>
+
+
+
+<p class="wp-block-paragraph">Paul Wall said organizers will keep handing out toys while supplies last.</p>
 ]]></content:encoded>
 					
-					<wfw:commentRss>https://allhiphop.com/news/queen-latifah-the-voice-finale-mia-knight-aretha-franklin/feed/</wfw:commentRss>
+					<wfw:commentRss>https://allhiphop.com/news/paul-wall-gives-young-houston-artists-a-stage-at-johnny-dangs-toy-drive/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
-		<post-id xmlns="com-wordpress:feed-additions:1">6169819</post-id>		<enclosure url="https://allhiphop.com/wp-content/uploads/2026/11/Queen-Latifah-1200x675.jpg" length="148160" type="image/jpeg" />
-		<media:content url="https://allhiphop.com/wp-content/uploads/2026/11/Queen-Latifah-1200x675.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
-		<media:thumbnail url="https://allhiphop.com/wp-content/uploads/2026/11/Queen-Latifah-400x225.jpg" width="400" height="225" />
+		<post-id xmlns="com-wordpress:feed-additions:1">6169881</post-id>		<enclosure url="https://allhiphop.com/wp-content/uploads/2023/09/Paul-Wall-1200x675.jpg" length="114382" type="image/jpeg" />
+		<media:content url="https://allhiphop.com/wp-content/uploads/2023/09/Paul-Wall-1200x675.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
+		<media:thumbnail url="https://allhiphop.com/wp-content/uploads/2023/09/Paul-Wall-400x225.jpg" width="400" height="225" />
 	</item>
 		<item>
-		<title>Jadakiss Believes Angie Martinez Saved Lives By Holding Back Tupac&#8217;s Interview</title>
-		<link>https://allhiphop.com/news/jadakiss-angie-martinez-tupac-tapes-saved-lives/</link>
-					<comments>https://allhiphop.com/news/jadakiss-angie-martinez-tupac-tapes-saved-lives/#respond</comments>
+		<title>Cardi B Triples Florida Soul Food Restaurant&#8217;s Lamb Chop Sales With One Visit</title>
+		<link>https://allhiphop.com/news/cardi-b-triples-florida-soul-food-restaurants-lamb-chop-sales-with-one-visit/</link>
+					<comments>https://allhiphop.com/news/cardi-b-triples-florida-soul-food-restaurants-lamb-chop-sales-with-one-visit/#respond</comments>
 		
 		<dc:creator><![CDATA[Nolan Strong]]></dc:creator>
-		<pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
+		<pubDate>Fri, 11 Dec 2026 03:45:00 +0000</pubDate>
 				<category><![CDATA[News]]></category>
+		<category><![CDATA[Cardi B]]></category>
+		<category><![CDATA[Hip-Hop News]]></category>
+		<category><![CDATA[Keith Lee]]></category>
+		<category><![CDATA[Rap News]]></category>
+		<guid isPermaLink="false">https://allhiphop.com/?p=6170286</guid>
+
+					<description><![CDATA[Cardi B's visit helps a Florida soul food restaurant triple lamb chop sales as new diners and other artists come calling.]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph"><a href="https://allhiphop.com/tag/cardi-b/">Cardi B</a> gave a Florida chef a reason to stock up on lamb chops after one late-night visit to her soul food restaurant.</p>
+
+
+
+<p class="wp-block-paragraph">Garden of Soul Food owner Sonia Frazier <a href="https://www.diningandcooking.com/us/113862/">told USA TODAY</a> that she&#8217;s seen a threefold increase in lamb chop sales since the Bronx rapper visited her Hollywood restaurant on November 20.</p>
+
+
+
+<p class="wp-block-paragraph">Frazier began taking birthday reservations and catering requests from first-time customers as the wait at her restaurant stretched to an hour on certain days.</p>
+
+
+
+<p class="wp-block-paragraph">The chef was about to shut down for the night when someone from Cardi B&#8217;s team called.</p>
+
+
+
+<p class="wp-block-paragraph">&#8220;I immediately went into, like, Gordon Ramsay,&#8221; Frazier recalled. Her kitchen had just minutes to prepare for the Grammy winner, who arrived with about nine people.</p>
+
+
+
+<p class="wp-block-paragraph">Cardi B ordered lamb chops cooked well done and shared her thoughts in a video Frazier posted online.</p>
+
+
+
+<p class="wp-block-paragraph">&#8220;First of all, the lamb chops are nice and tender,&#8221; the rapper said, going on to compare the cornbread to pound cake.</p>
+
+
+
+<p class="wp-block-paragraph">The restaurant&#8217;s Instagram following climbed to nearly 20,000 after the visit.</p>
+
+
+
+<p class="wp-block-paragraph">Frazier said representatives for other artists have also expressed interest in coming by when they&#8217;re in South Florida.</p>
+
+
+<figure class="wp-embed-instagram" style="width:100%;max-width:540px;"><blockquote class="instagram-media" style="width:100%;" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/p/DgAe-42umDI/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DgAe-42umDI/">https://www.instagram.com/p/DgAe-42umDI/</a></blockquote></figure>
+
+
+<p class="wp-block-paragraph">The chef&#8217;s business had been years in the making before the restaurant opened this spring.</p>
+
+
+
+<p class="wp-block-paragraph">According to <a href="https://www.gardenofsoulfood.online/about-us">its website</a>, Frazier started Garden of Soul Food as a catering operation in 2012 and brought her daughters into the business.</p>
+
+
+
+<p class="wp-block-paragraph">She also helped provide 1,000 meals a day to vulnerable residents during the pandemic.</p>
+
+
+
+<p class="wp-block-paragraph">Cardi B has shared her thoughts about independent restaurants in other cities, too.</p>
+
+
+
+<p class="wp-block-paragraph">She <a href="https://allhiphop.com/news/cardi-b-links-up-with-keith-lee-to-review-l-a-burger-restaurant/">joined food critic Keith Lee in Los Angeles</a> in 2024 to try burgers from Easy Street Burgers and rated its jalapeño burger nine out of 10.</p>
+
+
+
+<p class="wp-block-paragraph">The owner subsequently <a href="https://la.eater.com/2024/10/23/24267331/tiktok-los-angeles-restaurant-influencer-social-media-marketing-content-creator-latina-foodie-la">told Eater</a> that revenue grew by another 25% after their video, following an earlier boost from Lee&#8217;s review.</p>
+
+
+
+<p class="wp-block-paragraph">Garden of Soul Food also created a special based on Cardi B&#8217;s order that Frazier said she intended to keep on the menu.</p>
+
+
+
+<p class="wp-block-paragraph">The chef listed the price at $62 when she spoke to the Miami Herald.</p>
+
+
+
+<p class="wp-block-paragraph">&#8220;IT WAS THE COMMUNITY THAT MADE THE CONNECTION!&#8221; the restaurant wrote in an Instagram post quoted by USA TODAY, thanking the people who suggested the business to Cardi B.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://allhiphop.com/news/cardi-b-triples-florida-soul-food-restaurants-lamb-chop-sales-with-one-visit/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">6170286</post-id>		<enclosure url="https://allhiphop.com/wp-content/uploads/2026/09/Cardi-B-5-1200x675.jpg" length="233651" type="image/jpeg" />
+		<media:content url="https://allhiphop.com/wp-content/uploads/2026/09/Cardi-B-5-1200x675.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
+		<media:thumbnail url="https://allhiphop.com/wp-content/uploads/2026/09/Cardi-B-5-400x225.jpg" width="400" height="225" />
+	</item>
+		<item>
+		<title>Lucian Grainge Wants Streaming Services To Pay Human Artists More</title>
+		<link>https://allhiphop.com/news/lucian-grainge-streaming-royalties-human-artists/</link>
+					<comments>https://allhiphop.com/news/lucian-grainge-streaming-royalties-human-artists/#respond</comments>
+		
+		<dc:creator><![CDATA[Mike Winslow]]></dc:creator>
+		<pubDate>Fri, 11 Dec 2026 03:30:00 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Hip-Hop News]]></category>
+		<category><![CDATA[Rap News]]></category>
+		<category><![CDATA[Sir Lucian Grainge]]></category>
+		<category><![CDATA[UMG]]></category>
+		<guid isPermaLink="false">https://allhiphop.com/?p=6170022</guid>
+
+					<description><![CDATA[Lucian Grainge wants streaming services to pay career artists more and points to YouTube's new rule on fully AI-made music.]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph"><a href="https://allhiphop.com/tag/sir-lucian-grainge/">Lucian Grainge</a> wants streaming services to pay more for the music that draws listeners to a paid subscription in the first place.</p>
+
+
+
+<p class="wp-block-paragraph">Universal Music Group&#8217;s chairman and CEO argued in an interview with <a href="https://www.musicbusinessworldwide.com/sir-lucian-grainges-message-for-dsps-premium-music-is-worth-more-than-325-million-other-pieces-of-stuff/">Music Business Worldwide</a> at Capitol Studios in Hollywood that the size of a catalog tells platforms little about what fans value. He drew a comparison with English soccer: &#8220;You wouldn&#8217;t pay for the weather forecast at the same rate that you&#8217;d pay for Manchester United against Arsenal.&#8221;</p>
+
+
+
+<p class="wp-block-paragraph">Grainge recalled seven million or eight million songs being available when the music industry was developing its subscription model. His rough estimate for today was 325 million tracks, some of which he questioned calling songs at all. Music data company Luminate counted 253 million distinct audio recordings on streaming services in its 2025 year-end report.</p>
+
+
+
+<p class="wp-block-paragraph">His concern was that fully AI-generated recordings could take a share of subscribers&#8217; money away from the musicians whose work brought them to the service. Spotify, for instance, calculates what it owes rights holders separately in each country using revenue from subscriptions and music advertising. An eligible recording&#8217;s share depends on how much of that country&#8217;s listening it accounted for that month. To qualify for recording royalties, a track needs at least 1,000 streams worldwide over the previous 12 months and must reach a minimum number of individual listeners. Spotify doesn&#8217;t say how many listeners qualify a track, to prevent people from gaming the count.</p>
+
+
+
+<p class="wp-block-paragraph">Universal has already worked with Deezer on a different way of dividing up the money. In France in 2023, Deezer began counting plays twice for artists with at least 1,000 monthly streams from 500 or more listeners. Deezer also gave extra weight to songs people actively chose to play.</p>
+
+
+
+<p class="wp-block-paragraph">Grainge praised YouTube for <a href="https://allhiphop.com/news/suno-backs-youtubes-ai-royalty-cuts-plans-human-authored-music-badges/">changing which recordings can earn money from music subscriptions</a>. YouTube began rolling out its policy in December to exclude tracks made entirely with AI from those payments.</p>
+
+
+
+<p class="wp-block-paragraph">&#8220;Artists and songwriters are why fans stream music, why they subscribe and why they stay,&#8221; Universal&#8217;s chief digital officer Michael Nash said in <a href="https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/">YouTube&#8217;s announcement</a>.</p>
+
+
+
+<p class="wp-block-paragraph">YouTube also began offering a tool that lets artists who opt in detect AI imitations of their singing voices and decide whether to request removal.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://allhiphop.com/news/lucian-grainge-streaming-royalties-human-artists/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">6170022</post-id>		<enclosure url="https://allhiphop.com/wp-content/uploads/2024/05/Sir-Lucian-Grainge-1200x675.jpg" length="71362" type="image/jpeg" />
+		<media:content url="https://allhiphop.com/wp-content/uploads/2024/05/Sir-Lucian-Grainge-1200x675.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
+		<media:thumbnail url="https://allhiphop.com/wp-content/uploads/2024/05/Sir-Lucian-Grainge-400x225.jpg" width="400" height="225" />
+	</item>
+		<item>
+		<title>A$AP Rocky Defends His Household With Rihanna In Heated TikTok Debate</title>
+		<link>https://allhiphop.com/news/aap-rocky-defends-his-household-with-rihanna-in-heated-tiktok-debate/</link>
+					<comments>https://allhiphop.com/news/aap-rocky-defends-his-household-with-rihanna-in-heated-tiktok-debate/#respond</comments>
+		
+		<dc:creator><![CDATA[Nolan Strong]]></dc:creator>
+		<pubDate>Fri, 11 Dec 2026 03:15:00 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[A$AP Rocky]]></category>
+		<category><![CDATA[Hip-Hop News]]></category>
+		<category><![CDATA[Rap News]]></category>
+		<category><![CDATA[Rihanna]]></category>
+		<guid isPermaLink="false">https://allhiphop.com/?p=6170279</guid>
+
+					<description><![CDATA[A$AP Rocky fires back when a TikTok discussion about men's roles in relationships shifts to his life at home with Rihanna.]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph"><a href="https://allhiphop.com/tag/aap-rocky/">A$AP Rocky</a> drew a line when an online discussion about household duties turned to his relationship with Rihanna.</p>
+
+
+
+<p class="wp-block-paragraph">The Harlem rapper joined several TikTok Live participants who were debating whether men still serve a useful role in the household.</p>
+
+
+
+<p class="wp-block-paragraph">In the exchange <a href="https://www.tmz.com/2026/12/09/asap-rocky-slams-useless-men-narrative-tiktok-live-panel/">reported by TMZ</a>, Rocky acknowledged pushing back against a participant he believed had disrespected him first.</p>
+
+
+
+<p class="wp-block-paragraph">&#8220;I don&#8217;t need no stranger telling me what&#8217;s going on in my household. That is out of line, and y&#8217;all all know that,&#8221; Rocky said in the recording.</p>
+
+
+
+<p class="wp-block-paragraph">Rocky argued that he had a responsibility to show his two sons, RZA and Riot, what respectful treatment of women looks like.</p>
+
+
+
+<p class="wp-block-paragraph">He pointed to Rihanna&#8217;s strength and beauty as a Black woman while objecting to the panelist&#8217;s assessment of their relationship.</p>
+
+
+
+<p class="wp-block-paragraph">His concerns extended beyond his own family to what younger generations bring to relationships in general.</p>
+
+
+
+<p class="wp-block-paragraph">Rocky questioned men&#8217;s willingness to fulfill their responsibilities at home and said younger men in his family had complained that some women they encounter don&#8217;t prepare meals or clean.</p>
+
+
+
+<figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
+<iframe loading="lazy" class="youtube-player" title="YouTube video player" width="800" height="450" src="https://www.youtube.com/embed/Vzn1BiPy6Nw?version=3&#038;rel=1&#038;showsearch=0&#038;showinfo=1&#038;iv_load_policy=1&#038;fs=1&#038;hl=en-US&#038;autohide=2&#038;wmode=transparent" allowfullscreen="true" style="border:0;" sandbox="allow-scripts allow-same-origin allow-popups allow-presentation allow-popups-to-escape-sandbox"></iframe>
+</div></figure>
+
+
+
+<p class="wp-block-paragraph">The rapper has previously described how he and Rihanna play different roles in raising their children.</p>
+
+
+
+<p class="wp-block-paragraph">In an interview with <a href="https://www.wmagazine.com/culture/asap-rocky-rihanna-cover-interview">W Magazine</a>, Rocky described how he and Rihanna each bring their own abilities to parenting and how he can count on her support.</p>
+
+
+
+<p class="wp-block-paragraph">&#8220;She could never be a great dad, because she&#8217;s a great mom,&#8221; Rocky said before joking about his own skills as a father.</p>
+
+
+
+<p class="wp-block-paragraph">Rocky has <a href="https://allhiphop.com/news/asap-rocky-recalls-crazy-lesson-his-father-taught-him/">also spoken about the example his late father set for him</a> and how he wants to teach his own boys to be confident without losing their humility.</p>
+
+
+
+<p class="wp-block-paragraph">He also credited help from both sides of their family for making it possible to raise their children.</p>
+
+
+
+<p class="wp-block-paragraph">Rihanna has expressed admiration for Rocky&#8217;s approach to fatherhood as well.</p>
+
+
+
+<p class="wp-block-paragraph">In an interview with <a href="https://www.harpersbazaar.com/culture/art-books-music/a63741955/rihanna-motherhood-music-dior-campaign-interview-2025/">Harper&#8217;s Bazaar</a>, the singer and Fenty founder joked that sometimes their boys seem more interested in spending time with him than with her.</p>
+
+
+
+<p class="wp-block-paragraph">The couple welcomed their third child, a daughter named Rocki, in September 2025, and Rihanna recently <a href="https://allhiphop.com/news/rihannas-daughter-rocki-takes-a-stroll-with-a-snack-in-new-video/">shared a video of her walking</a> on her own across the kitchen.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://allhiphop.com/news/aap-rocky-defends-his-household-with-rihanna-in-heated-tiktok-debate/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">6170279</post-id>		<enclosure url="https://allhiphop.com/wp-content/uploads/2025/05/AAP-Rocky-1200x675.png" length="1367306" type="image/png" />
+		<media:content url="https://allhiphop.com/wp-content/uploads/2025/05/AAP-Rocky-1200x675.png" medium="image" type="image/png" width="1200" height="675" />
+		<media:thumbnail url="https://allhiphop.com/wp-content/uploads/2025/05/AAP-Rocky-400x225.png" width="400" height="225" />
+	</item>
+		<item>
+		<title>Trae Tha Truth Opens Free Grocery Pantry At Houston&#8217;s Kashmere High School</title>
+		<link>https://allhiphop.com/news/trae-tha-truth-opens-free-grocery-pantry-at-houstons-kashmere-high-school/</link>
+					<comments>https://allhiphop.com/news/trae-tha-truth-opens-free-grocery-pantry-at-houstons-kashmere-high-school/#respond</comments>
+		
+		<dc:creator><![CDATA[Mike Winslow]]></dc:creator>
+		<pubDate>Fri, 11 Dec 2026 03:00:00 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Hip-Hop News]]></category>
+		<category><![CDATA[Rap News]]></category>
+		<category><![CDATA[Trae Tha Truth]]></category>
+		<guid isPermaLink="false">https://allhiphop.com/?p=6169875</guid>
+
+					<description><![CDATA[Trae Tha Truth brings groceries to Kashmere High after its principal saw what he had done for a Houston middle school.]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph"><a href="https://allhiphop.com/tag/trae-tha-truth/">Trae Tha Truth</a> helped turn an office at Houston&#8217;s Kashmere High School into a place where students can pick up free groceries.</p>
+
+
+
+<p class="wp-block-paragraph">The Houston rapper opened the pantry Tuesday, December 8, five days after he helped stock one at a middle school across town.</p>
+
+
+
+<p class="wp-block-paragraph">At the campus in Houston&#8217;s Trinity Gardens neighborhood, volunteers filled shelves with canned food, ramen and bottled water for students to take home, <a href="https://www.houstonchronicle.com/news/houston-texas/trending/article/trae-tha-truth-kashmere-high-grocery-pantry-22570459.php">the Houston Chronicle reported</a>.</p>
+
+
+
+<p class="wp-block-paragraph">Kashmere principal Teri Hampton put her school forward after hearing about the <a href="https://allhiphop.com/news/trae-tha-truth-opens-free-grocery-store-inside-houston-middle-school/">first pantry at Fondren Middle School</a>.</p>
+
+
+
+<p class="wp-block-paragraph">She nominated Kashmere on KHOU 11&#8217;s Facebook page and other people backed her choice in the comments.</p>
+
+
+
+<p class="wp-block-paragraph">&#8220;This right here is ensuring that we take care of the whole child,&#8221; Hampton told the Chronicle.</p>
+
+
+
+<p class="wp-block-paragraph">&#8220;I realized there&#8217;s still a need,&#8221; Trae told the paper, recalling students he had encountered while doing relief work in Gary, Indiana.</p>
+
+
+
+<p class="wp-block-paragraph">The food is meant to go home with students who count on breakfast and lunch at school.</p>
+
+
+
+<p class="wp-block-paragraph">The Houston Independent School District starts winter recess December 21, and students will not return to class until January 5.</p>
+
+
+
+<p class="wp-block-paragraph">At Fondren, principal LaKia Jackson had answered Trae&#8217;s call for schools that could use groceries.</p>
+
+
+
+<p class="wp-block-paragraph">She told KHOU 11 that some of her students had nothing to eat between leaving school around 4:30 p.m. and returning the next morning.</p>
+
+
+
+<p class="wp-block-paragraph">Within three days, a section of the school&#8217;s counseling suite held food those students could take with them.</p>
+
+
+
+<figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
+<iframe loading="lazy" class="youtube-player" title="YouTube video player" width="800" height="450" src="https://www.youtube.com/embed/SGqKbhLM4PU?version=3&#038;rel=1&#038;showsearch=0&#038;showinfo=1&#038;iv_load_policy=1&#038;fs=1&#038;hl=en-US&#038;autohide=2&#038;wmode=transparent" allowfullscreen="true" style="border:0;" sandbox="allow-scripts allow-same-origin allow-popups allow-presentation allow-popups-to-escape-sandbox"></iframe>
+</div></figure>
+
+
+
+<p class="wp-block-paragraph">Years before he helped stock those shelves, Trae covered graduation dues for 13 seniors at Booker T.</p>
+
+
+
+<p class="wp-block-paragraph">Washington High School in 2019, including the $60 each owed for a cap and gown.</p>
+
+
+
+<p class="wp-block-paragraph">&#8220;The main message is that they&#8217;re not alone. We&#8217;re proud of them,&#8221; Trae <a href="https://abc13.com/post/trae-tha-truth-covers-graduation-costs-for-13-high-schoolers/5311181/">told ABC13</a> at the time.</p>
+
+
+
+<p class="wp-block-paragraph">By 2022, Trae was working with the district on a place where students experiencing homelessness could pick out what they needed.</p>
+
+
+
+<p class="wp-block-paragraph">The first Truth&#8217;s Do Good Closet opened at Ethel M.</p>
+
+
+
+<p class="wp-block-paragraph">Young Elementary School that September, with groceries alongside school supplies and clothing.</p>
+
+
+
+<p class="wp-block-paragraph">Chris Tam of the Good Living Foundation helped Trae set up the project, and Kroger agreed to supply the groceries.</p>
+
+
+
+<p class="wp-block-paragraph">Trae told the Chronicle he plans to bring another grocery pantry to Houston&#8217;s Cullen Middle School.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://allhiphop.com/news/trae-tha-truth-opens-free-grocery-pantry-at-houstons-kashmere-high-school/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">6169875</post-id>		<enclosure url="https://allhiphop.com/wp-content/uploads/2022/10/Trae-tha-Truth-1200x675.jpg" length="146461" type="image/jpeg" />
+		<media:content url="https://allhiphop.com/wp-content/uploads/2022/10/Trae-tha-Truth-1200x675.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
+		<media:thumbnail url="https://allhiphop.com/wp-content/uploads/2022/10/Trae-tha-Truth-400x225.jpg" width="400" height="225" />
+	</item>
+		<item>
+		<title>50 Cent Reveals What He &#038; Eminem Discussed About Angie Martinez&#8217;s Tupac Tapes</title>
+		<link>https://allhiphop.com/news/50-cent-reveals-what-he-eminem-discussed-about-angie-martinezs-tupac-tapes/</link>
+					<comments>https://allhiphop.com/news/50-cent-reveals-what-he-eminem-discussed-about-angie-martinezs-tupac-tapes/#respond</comments>
+		
+		<dc:creator><![CDATA[Nolan Strong]]></dc:creator>
+		<pubDate>Fri, 11 Dec 2026 02:45:00 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[50 Cent]]></category>
 		<category><![CDATA[Angie Martinez]]></category>
-		<category><![CDATA[fat Joe]]></category>
+		<category><![CDATA[Eminem]]></category>
 		<category><![CDATA[Hip-Hop News]]></category>
-		<category><![CDATA[Jadakiss]]></category>
 		<category><![CDATA[Rap News]]></category>
 		<category><![CDATA[Tupac Shakur]]></category>
-		<guid isPermaLink="false">https://allhiphop.com/?p=6169829</guid>
+		<guid isPermaLink="false">https://allhiphop.com/?p=6170283</guid>
 
-					<description><![CDATA[Jadakiss weighs what was at stake for New York when Angie Martinez had to choose which parts of Tupac's interview to air.]]></description>
+					<description><![CDATA[50 Cent reveals his private conversation with Eminem about how today's audiences could misunderstand Angie Martinez's Tupac tapes.]]></description>
 										<content:encoded><![CDATA[
-<p class="wp-block-paragraph"><a href="https://allhiphop.com/tag/jadakiss/">Jadakiss</a> is backing Angie Martinez&#8217;s decision to air only about 12 minutes of her conversation with Tupac Shakur on New York radio. The Yonkers rapper and his podcast co-host Fat Joe revisited that decision after Netflix released <em>The Tupac Tapes with Angie Martinez</em>.</p>
+<p class="wp-block-paragraph"><a href="https://allhiphop.com/tag/50-cent/">50 Cent</a> says he traded texts with Eminem about what today&#8217;s Hip-Hop listeners might misunderstand when they hear the Tupac tapes.</p>
 
 
 
-<p class="wp-block-paragraph">&#8220;I think she saved lives by saving the tapes for so long,&#8221; Jadakiss said on <a href="https://www.iheart.com/podcast/1119-joe-and-jada-274109383/episode/fat-joe-jadakiss-react-to-angie-martinezs-tupac-tapes-talk-to-e11even-owner-gino-lopinto-about-gta6s-club-919-351723910/"><em>Joe and Jada</em></a>. He and Fat Joe wondered whether Bad Boy Records founder Sean Combs would have moved to Los Angeles if listeners had heard the whole interview back then. &#8220;I don&#8217;t think he would even have moved there,&#8221; Jadakiss said.</p>
+<p class="wp-block-paragraph">The Queens rapper brought up his conversation with Eminem on Jason and Travis Kelce&#8217;s <a href="https://www.youtube.com/watch?v=60epN3cyKr4"><em>New Heights</em></a> podcast as the brothers discussed how artists develop their craft.</p>
 
 
 
-<p class="wp-block-paragraph">Jadakiss was recording for Combs at Bad Boy when he worked with The Notorious B.I.G. He and his LOX partners Styles P and Sheek Louch recorded &#8220;Last Day&#8221; with the Brooklyn rapper for <em>Life After Death</em>, the album that arrived shortly after Biggie&#8217;s death in 1997.</p>
+<p class="wp-block-paragraph">50 Cent said he believes knowledge of the era can change the way people interpret Tupac&#8217;s words.</p>
 
 
 
-<p class="wp-block-paragraph">Martinez told <a href="https://www.netflix.com/tudum/articles/the-tupac-tapes-with-angie-martinez-interview">Netflix&#8217;s Tudum</a> she wanted her New York listeners to hear Tupac explain that his dispute wasn&#8217;t with their whole city. He&#8217;d called hoping she&#8217;d appear in his &#8220;I Ain&#8217;t Mad at Cha&#8221; video, and she turned down the part but accepted his invitation to talk at his Los Angeles home.</p>
+<p class="wp-block-paragraph">&#8220;When you take it out of the time period, you take it out of context,&#8221; he told the Kelces.</p>
 
 
 
-<p class="wp-block-paragraph">Back at the radio station, Martinez used a razor blade to cut the tape and set aside the parts she thought could put people at risk. &#8220;I felt a responsibility to protect something that was never meant to become his final statement,&#8221; she told Tudum of keeping the rest private after he died.</p>
+<p class="wp-block-paragraph">He welcomed the opportunity for people to hear the recordings but suggested there was a need for further discussion of their contents.</p>
+
+
+
+<p class="wp-block-paragraph">As 50 Cent sees it, listeners may reach very different conclusions about what Tupac meant than people who lived through that period because &#8220;not everyone will understand.&#8221;</p>
+
+
+
+<p class="wp-block-paragraph">The recordings that 50 Cent and Eminem discussed date back three decades to the height of the East Coast-West Coast feud.</p>
+
+
+
+<p class="wp-block-paragraph">Hot 97 radio host Angie Martinez wanted her audience in New York to hear that Tupac&#8217;s grievances weren&#8217;t aimed at the entire city.</p>
+
+
+
+<p class="wp-block-paragraph">After recording him in Los Angeles, she chose to keep the material she considered potentially dangerous off the radio.</p>
 
 
 
 <figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
-<iframe loading="lazy" class="youtube-player" title="YouTube video player" width="800" height="450" src="https://www.youtube.com/embed/1XSGIPrXkBc?version=3&#038;rel=1&#038;showsearch=0&#038;showinfo=1&#038;iv_load_policy=1&#038;fs=1&#038;hl=en-US&#038;autohide=2&#038;wmode=transparent" allowfullscreen="true" style="border:0;" sandbox="allow-scripts allow-same-origin allow-popups allow-presentation allow-popups-to-escape-sandbox"></iframe>
+<iframe loading="lazy" class="youtube-player" title="YouTube video player" width="800" height="450" src="https://www.youtube.com/embed/60epN3cyKr4?version=3&#038;rel=1&#038;showsearch=0&#038;showinfo=1&#038;iv_load_policy=1&#038;fs=1&#038;hl=en-US&#038;autohide=2&#038;wmode=transparent" allowfullscreen="true" style="border:0;" sandbox="allow-scripts allow-same-origin allow-popups allow-presentation allow-popups-to-escape-sandbox"></iframe>
 </div></figure>
 
 
 
-<p class="wp-block-paragraph">When Martinez shared more of the recording on Netflix, she invited people who knew Tupac to listen with her. The podcast hosts singled out <a href="https://allhiphop.com/news/exclusive-erica-ford-recalls-the-queens-meeting-where-tupac-planned-to-stop-killings/">Queens organizer Erica Ford</a>, one of the guests who discussed the tapes in the four episodes that premiered on November 27.</p>
+<p class="wp-block-paragraph">Netflix brought the material to its subscribers on November 27 through <a href="https://www.netflix.com/tudum/articles/the-tupac-tapes-with-angie-martinez-interview?inapp=true-65"><em>The Tupac Tapes with Angie Martinez</em></a>.</p>
 
 
 
-<p class="wp-block-paragraph">Ford remembered Tupac sitting in her living room with rapper Stretch and other New Yorkers to work out how to stop killings in their neighborhoods. &#8220;I think he was made of love. Like he really wanted to see and do something different,&#8221; Ford told AllHipHop.</p>
+<p class="wp-block-paragraph">The first four episodes put excerpts alongside the recollections of people with their own connections to Tupac and the culture he helped shape.</p>
 
 
 
-<p class="wp-block-paragraph">On December 3, Netflix released a version that sets the panel aside and runs about two hours on Martinez&#8217;s interview alone.</p>
+<p class="wp-block-paragraph">One of those guests, violence prevention advocate Erica Ford, <a href="https://allhiphop.com/news/exclusive-erica-ford-recalls-the-queens-meeting-where-tupac-planned-to-stop-killings/">told AllHipHop</a> about a different side of Tupac that she saw while organizing in New York.</p>
+
+
+
+<p class="wp-block-paragraph">Ford recalled a meeting at her Queens home where the rapper helped formulate guidelines intended to reduce violence among people involved in the street trade.</p>
+
+
+
+<p class="wp-block-paragraph">&#8220;I think he was made of love. Like he really wanted to see and do something different,&#8221; Ford said in an exclusive interview with AllHipHop.</p>
+
+
+
+<p class="wp-block-paragraph">Members of Tupac&#8217;s circle have also addressed the prospect of old disputes resurfacing because of the tapes.</p>
+
+
+
+<p class="wp-block-paragraph">Outlawz member E.D.I. Mean watched Martinez conduct the interview at Tupac&#8217;s home and warned AllHipHop that revisiting the feud could revive divisions among listeners.</p>
+
+
+
+<p class="wp-block-paragraph">Viewers have been able to hear roughly two hours of the recording apart from the guests&#8217; reactions since Netflix released Episode 5 on December 3.</p>
 ]]></content:encoded>
 					
-					<wfw:commentRss>https://allhiphop.com/news/jadakiss-angie-martinez-tupac-tapes-saved-lives/feed/</wfw:commentRss>
+					<wfw:commentRss>https://allhiphop.com/news/50-cent-reveals-what-he-eminem-discussed-about-angie-martinezs-tupac-tapes/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
-		<post-id xmlns="com-wordpress:feed-additions:1">6169829</post-id>		<enclosure url="https://allhiphop.com/wp-content/uploads/2022/09/Jadakiss-1200x675.png" length="1146667" type="image/png" />
-		<media:content url="https://allhiphop.com/wp-content/uploads/2022/09/Jadakiss-1200x675.png" medium="image" type="image/png" width="1200" height="675" />
-		<media:thumbnail url="https://allhiphop.com/wp-content/uploads/2022/09/Jadakiss-400x225.png" width="400" height="225" />
+		<post-id xmlns="com-wordpress:feed-additions:1">6170283</post-id>		<enclosure url="https://allhiphop.com/wp-content/uploads/2024/09/50-Cent-and-Eminem-1200x675.jpg" length="170286" type="image/jpeg" />
+		<media:content url="https://allhiphop.com/wp-content/uploads/2024/09/50-Cent-and-Eminem-1200x675.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
+		<media:thumbnail url="https://allhiphop.com/wp-content/uploads/2024/09/50-Cent-and-Eminem-400x225.jpg" width="400" height="225" />
 	</item>
 		<item>
-		<title>Banksy Honors Michael Caine With London Graffiti Built Around Security Cameras</title>
-		<link>https://allhiphop.com/news/banksy-honors-michael-caine-with-london-graffiti-built-around-security-cameras/</link>
-					<comments>https://allhiphop.com/news/banksy-honors-michael-caine-with-london-graffiti-built-around-security-cameras/#respond</comments>
+		<title>Spotify Cuts About 400 Jobs As It Weighs Further Changes For 2027</title>
+		<link>https://allhiphop.com/news/spotify-layoffs-400-jobs-2027/</link>
+					<comments>https://allhiphop.com/news/spotify-layoffs-400-jobs-2027/#respond</comments>
 		
 		<dc:creator><![CDATA[Nolan Strong]]></dc:creator>
-		<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[banksy]]></category>
-		<category><![CDATA[Hip-Hop News]]></category>
-		<category><![CDATA[Michael Caine]]></category>
-		<category><![CDATA[Rap News]]></category>
-		<guid isPermaLink="false">https://allhiphop.com/?p=6169328</guid>
-
-					<description><![CDATA[Banksy uses existing surveillance cameras in his new tribute to Michael Caine, extending a decades-long approach to street art.]]></description>
-										<content:encoded><![CDATA[
-<p class="wp-block-paragraph"><a href="https://allhiphop.com/tag/banksy/">Banksy</a> found a way to remember Michael Caine on a London wall without having to paint the actor&#8217;s entire face.</p>
-
-
-
-<p class="wp-block-paragraph">The street artist shared a photograph of the tribute on Monday, December 7, with the message &#8220;R.I.P. Michael Caine&#8221; on <a href="https://banksy.co.uk/">his official website</a> and Instagram account.</p>
-
-
-
-<p class="wp-block-paragraph">The artwork relies on two surveillance cameras already mounted beside one another on the wall of Gwydyr House, a government building in London&#8217;s Whitehall, <a href="https://apnews.com/article/banksy-michael-caine-eyes-camera-london-graffiti-b10d647a5e13cd6329c04faddbd3018e">according to the Associated Press</a>.</p>
-
-
-
-<p class="wp-block-paragraph">Banksy painted a curved nose and a small smile underneath them, allowing the cameras to stand in for the late actor&#8217;s eyes.</p>
-
-
-
-<p class="wp-block-paragraph">Caine died December 1 at 93, having announced his retirement from acting in 2023 after starring in <em>The Great Escaper</em>.</p>
-
-
-
-<p class="wp-block-paragraph">The British actor won Oscars for <em>Hannah and Her Sisters</em> and <em>The Cider House Rules</em> and shared the screen with singer Beyoncé in <em>Austin Powers in Goldmember</em>.</p>
-
-
-
-<p class="wp-block-paragraph">His earlier portrayal of intelligence agent Harry Palmer in the 1965 film <em>The Ipcress File</em> also involved surveillance.</p>
-
-
-
-<figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
-<iframe loading="lazy" class="youtube-player" title="YouTube video player" width="800" height="450" src="https://www.youtube.com/embed/UTy6emOwOOc?version=3&#038;rel=1&#038;showsearch=0&#038;showinfo=1&#038;iv_load_policy=1&#038;fs=1&#038;hl=en-US&#038;autohide=2&#038;wmode=transparent" allowfullscreen="true" style="border:0;" sandbox="allow-scripts allow-same-origin allow-popups allow-presentation allow-popups-to-escape-sandbox"></iframe>
-</div></figure>
-
-
-
-<p class="wp-block-paragraph">Banksy developed his approach to public art in Bristol before moving to London, emerging from a British graffiti scene influenced by Hip-Hop culture from New York.</p>
-
-
-
-<p class="wp-block-paragraph">In an early interview with journalist Fiona McClymont Magee, who later <a href="https://www.intheirwords.uk/banksy">published excerpts from their conversation</a>, he described the impulse behind some of his public work.</p>
-
-
-
-<p class="wp-block-paragraph">&#8220;Sometimes I paint just because I&#8217;ve got nothing and I just want to kick the city up the a###,&#8221; Banksy said.</p>
-
-
-
-<p class="wp-block-paragraph">Banksy also brought graffiti&#8217;s relationship with music to his Dismaland exhibition in Weston-super-Mare in 2015, where performers included DJ Premier, Run the Jewels and De La Soul.</p>
-
-
-
-<p class="wp-block-paragraph">Banksy <a href="https://www.theguardian.com/artanddesign/2015/aug/22/banksy-interviews-run-the-jewels-dismaland">interviewed Run the Jewels for The Guardian</a> before the show, and the duo&#8217;s rapper El-P told him, &#8220;The bravest artists I&#8217;ve ever known have always been graf artists.&#8221;</p>
-
-
-
-<p class="wp-block-paragraph"><a href="https://allhiphop.com/videos/de-la-soul-and-damon-albarn-jones-perform-feel-good-inc-at-dismaland/">De La Soul brought out Gorillaz musician Damon Albarn</a> to perform &#8220;Feel Good Inc.&#8221; at the temporary art attraction.</p>
-
-
-
-<p class="wp-block-paragraph">In 2025, court officials had a Banksy mural scrubbed off a wall at London&#8217;s Royal Courts of Justice.</p>
-
-
-
-<p class="wp-block-paragraph">Westminster City Council took a different approach earlier this year, initially leaving Banksy&#8217;s bronze sculpture of a man holding a flag in place at Waterloo Place.</p>
-
-
-
-<p class="wp-block-paragraph">Whitehall drew a new crowd of people looking for Banksy&#8217;s work and taking selfies as Monday wore on.</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://allhiphop.com/news/banksy-honors-michael-caine-with-london-graffiti-built-around-security-cameras/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">6169328</post-id>		<enclosure url="https://allhiphop.com/wp-content/uploads/2026/12/Michael-Caine-1200x675.png" length="1411794" type="image/png" />
-		<media:content url="https://allhiphop.com/wp-content/uploads/2026/12/Michael-Caine-1200x675.png" medium="image" type="image/png" width="1200" height="675" />
-		<media:thumbnail url="https://allhiphop.com/wp-content/uploads/2026/12/Michael-Caine-400x225.png" width="400" height="225" />
-	</item>
-		<item>
-		<title>Danny Boy Wonders Where Angie Martinez Would Fit In Tupac&#8217;s &#8216;I Ain&#8217;t Mad At Cha&#8217; Video</title>
-		<link>https://allhiphop.com/news/danny-boy-angie-martinez-tupac-i-aint-mad-at-cha-video/</link>
-					<comments>https://allhiphop.com/news/danny-boy-angie-martinez-tupac-i-aint-mad-at-cha-video/#respond</comments>
-		
-		<dc:creator><![CDATA[Mike Winslow]]></dc:creator>
-		<pubDate>Thu, 10 Dec 2026 07:00:00 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Angie Martinez]]></category>
-		<category><![CDATA[Danny Boy]]></category>
-		<category><![CDATA[Hip-Hop News]]></category>
-		<category><![CDATA[Rap News]]></category>
-		<category><![CDATA[Tupac Shakur]]></category>
-		<guid isPermaLink="false">https://allhiphop.com/?p=6169838</guid>
-
-					<description><![CDATA[Danny Boy remembers filming Tupac's heaven scene and pictures a different role for Angie Martinez behind the turntables.]]></description>
-										<content:encoded><![CDATA[
-<p class="wp-block-paragraph"><a href="https://allhiphop.com/tag/danny-boy/">Danny Boy</a> can picture radio host Angie Martinez behind the turntables in Tupac Shakur&#8217;s &#8220;California Love&#8221; video. Martinez says the rapper asked her to appear in &#8220;I Ain&#8217;t Mad At Cha,&#8221; the video the former Death Row Records singer remembers making with him.</p>
-
-
-
-<p class="wp-block-paragraph">&#8220;I just don&#8217;t know where she would have fit,&#8221; Danny Boy told <a href="https://www.youtube.com/watch?v=c5mQveypn1c">The Art of Dialogue</a> when the interviewer brought up Martinez&#8217;s account of the invitation. Danny Boy sang the hook and joined Tupac in heaven for a scene filled with lookalikes of entertainers who&#8217;d died. &#8220;Everybody was supposed to be dead,&#8221; he said of the people they met there.</p>
-
-
-
-<p class="wp-block-paragraph">One role outside that scene came up in the conversation: a woman in an ambulance. &#8220;I don&#8217;t know who she would have been, but okay,&#8221; Danny Boy said before suggesting the DJ role in the other video.</p>
-
-
-
-<p class="wp-block-paragraph">Martinez described the call while discussing how she landed the interview at the center of her Netflix series <em>The Tupac Tapes with Angie Martinez</em>. &#8220;The conversation started when Pac reached out about me appearing in his &#8216;I Ain&#8217;t Mad at Cha&#8217; video,&#8221; she told <a href="https://www.netflix.com/tudum/articles/the-tupac-tapes-with-angie-martinez-interview">Netflix&#8217;s Tudum</a>.</p>
-
-
-
-<figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
-<iframe loading="lazy" class="youtube-player" title="YouTube video player" width="800" height="450" src="https://www.youtube.com/embed/c5mQveypn1c?version=3&#038;rel=1&#038;showsearch=0&#038;showinfo=1&#038;iv_load_policy=1&#038;fs=1&#038;hl=en-US&#038;autohide=2&#038;wmode=transparent" allowfullscreen="true" style="border:0;" sandbox="allow-scripts allow-same-origin allow-popups allow-presentation allow-popups-to-escape-sandbox"></iframe>
-</div></figure>
-
-
-
-<p class="wp-block-paragraph">Martinez told <a href="https://www.gq.com/story/the-tupac-tapes-angie-martinez">GQ</a> that rapper Monie Love&#8217;s experience appearing in a video for Tha Dogg Pound was one reason she turned down Tupac&#8217;s offer. She wanted her Hot 97 listeners to hear him explain that his dispute wasn&#8217;t with everyone in New York. In 1996, she went to his Los Angeles home to record that conversation.</p>
-
-
-
-<p class="wp-block-paragraph">Danny Boy recalled what a visit from Tupac sounded like when they worked in neighboring studios in Tarzana, California. &#8220;He would come in the booth saying, &#8216;Come on D lace this part, I got something for you man,'&#8221; Danny Boy <a href="https://allhiphop.com/features/danny-boy-life-after-death-row/">told AllHipHop</a>.</p>
-
-
-
-<p class="wp-block-paragraph">On the video set, Danny Boy and Tupac stepped out of their dressing room to see men made up as Donny Hathaway, Dizzy Gillespie and Redd Foxx, the singer told <a href="https://www.whomag.net/danny-boy/">WHO?MAG</a>. &#8220;The sad thing is 2pac never had an opportunity to see the video when it was done,&#8221; he recalled.</p>
-
-
-
-<p class="wp-block-paragraph">Days after Tupac died, Danny Boy watched the finished video at Death Row co-founder Suge Knight&#8217;s home, where the director had sent the reel.</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://allhiphop.com/news/danny-boy-angie-martinez-tupac-i-aint-mad-at-cha-video/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">6169838</post-id>		<enclosure url="https://allhiphop.com/wp-content/uploads/2023/06/Angie-Martinez-1200x675.jpg" length="137716" type="image/jpeg" />
-		<media:content url="https://allhiphop.com/wp-content/uploads/2023/06/Angie-Martinez-1200x675.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
-		<media:thumbnail url="https://allhiphop.com/wp-content/uploads/2023/06/Angie-Martinez-400x225.jpg" width="400" height="225" />
-	</item>
-		<item>
-		<title>Giggs Cancels Wembley Show With The LOX &#038; Beenie Man</title>
-		<link>https://allhiphop.com/news/giggs-cancels-wembley-show-the-lox-beenie-man/</link>
-					<comments>https://allhiphop.com/news/giggs-cancels-wembley-show-the-lox-beenie-man/#respond</comments>
-		
-		<dc:creator><![CDATA[Mike Winslow]]></dc:creator>
-		<pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Beenie Man]]></category>
-		<category><![CDATA[Giggs]]></category>
-		<category><![CDATA[Hip-Hop News]]></category>
-		<category><![CDATA[Rap News]]></category>
-		<category><![CDATA[The Lox]]></category>
-		<guid isPermaLink="false">https://allhiphop.com/?p=6169822</guid>
-
-					<description><![CDATA[Giggs sends Wembley ticket holders to their sellers for refunds after calling off a night with The LOX and Beenie Man.]]></description>
-										<content:encoded><![CDATA[
-<p class="wp-block-paragraph"><a href="https://allhiphop.com/tag/giggs/">Giggs</a> won&#8217;t be sharing a stage with The LOX and Beenie Man at Wembley this month after his hometown show was canceled. The Peckham rapper planned to host and perform at The Chronicles of Giggs on December 16 at London&#8217;s OVO Arena Wembley.</p>
-
-
-
-<p class="wp-block-paragraph">In a <a href="https://www.instagram.com/officialgiggs/p/DgqBWM2M30r/">signed note posted to Instagram</a> on December 7, Giggs cited &#8220;unforeseen circumstances&#8221; and directed ticket holders to their original sellers for refund information. &#8220;I know a lot of you made plans to be there, and I&#8217;m sorry to let you down,&#8221; he wrote.</p>
-
-
-<figure class="wp-embed-instagram" style="width:100%;max-width:540px;"><blockquote class="instagram-media" style="width:100%;" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/p/DgqBWM2M30r/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DgqBWM2M30r/">https://www.instagram.com/p/DgqBWM2M30r/</a></blockquote></figure>
-
-
-<p class="wp-block-paragraph">Giggs built the lineup around artists who influenced him as a rapper and as a DJ. Alongside New York rappers Jadakiss, Styles P and Sheek Louch of The LOX and Jamaican dancehall star Beenie Man, he booked British garage group Heartless Crew and south London sound system Saxon Sound.</p>
-
-
-
-<p class="wp-block-paragraph">&#8220;It&#8217;s the chronicles of Giggs, but it&#8217;s also other catalogues that have helped me become Giggs as well,&#8221; he told <a href="https://www.rollingstone.co.uk/music/features/how-giggs-became-a-trailblazer-interview-rolling-stone-uk-awards-66445/">Rolling Stone UK</a> about the lineup. The idea came to him at the British debut of Diaspora Calling!, where he played his own set before staying to hear other artists at the National Bowl in Milton Keynes.</p>
-
-
-
-<figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
-<iframe loading="lazy" class="youtube-player" title="YouTube video player" width="800" height="450" src="https://www.youtube.com/embed/GGA-fqsBs9o?version=3&#038;rel=1&#038;showsearch=0&#038;showinfo=1&#038;iv_load_policy=1&#038;fs=1&#038;hl=en-US&#038;autohide=2&#038;wmode=transparent" allowfullscreen="true" style="border:0;" sandbox="allow-scripts allow-same-origin allow-popups allow-presentation allow-popups-to-escape-sandbox"></iframe>
-</div></figure>
-
-
-
-<p class="wp-block-paragraph">Giggs recalled hearing Erykah Badu and watching comedian Dave Chappelle and DJ Cipha Sounds play reggae, dancehall and Hip-Hop before Fugees members Lauryn Hill and Wyclef Jean took the stage. He wanted the Wembley audience to feel the way he did hearing those records that night.</p>
-
-
-
-<p class="wp-block-paragraph">When Giggs explained why he&#8217;d picked Saxon Sound, he pointed to his own days behind the decks and his appreciation for sound systems. &#8220;I used to mix ragga, I used to DJ a lot more and my little brothers, they used to MC on garage and that,&#8221; he <a href="https://allhiphop.com/features/uk-week-on-allhiphop-com-giggs-on-his-southern-rap-roots-more/">told AllHipHop in an interview</a>.</p>
-
-
-
-<p class="wp-block-paragraph">In that interview, Giggs named Beenie Man among the dancehall artists he grew up on and recalled listening to N.W.A at school, with Ice Cube his favorite. He said he began rapping at home with his younger brother in 2002 before he thought of making music for a living.</p>
-
-
-
-<p class="wp-block-paragraph">Giggs gave no new date for Wembley but told ticket holders, &#8220;Chronicles isn&#8217;t over.&#8221;</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://allhiphop.com/news/giggs-cancels-wembley-show-the-lox-beenie-man/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">6169822</post-id>		<enclosure url="https://allhiphop.com/wp-content/uploads/2025/10/Giggs-2-1200x675.png" length="1186676" type="image/png" />
-		<media:content url="https://allhiphop.com/wp-content/uploads/2025/10/Giggs-2-1200x675.png" medium="image" type="image/png" width="1200" height="675" />
-		<media:thumbnail url="https://allhiphop.com/wp-content/uploads/2025/10/Giggs-2-400x225.png" width="400" height="225" />
-	</item>
-		<item>
-		<title>Katt Williams Hits Arena Circuit Again With 25-Plus-City Tour</title>
-		<link>https://allhiphop.com/news/katt-williams-hits-arena-circuit-again-with-25-plus-city-tour/</link>
-					<comments>https://allhiphop.com/news/katt-williams-hits-arena-circuit-again-with-25-plus-city-tour/#respond</comments>
-		
-		<dc:creator><![CDATA[Nolan Strong]]></dc:creator>
-		<pubDate>Thu, 10 Dec 2026 05:00:00 +0000</pubDate>
+		<pubDate>Fri, 11 Dec 2026 02:30:00 +0000</pubDate>
 				<category><![CDATA[News]]></category>
 		<category><![CDATA[Hip-Hop News]]></category>
-		<category><![CDATA[Katt Williams]]></category>
+		<category><![CDATA[Music Streaming]]></category>
 		<category><![CDATA[Rap News]]></category>
-		<guid isPermaLink="false">https://allhiphop.com/?p=6169205</guid>
+		<category><![CDATA[Spotify]]></category>
+		<guid isPermaLink="false">https://allhiphop.com/?p=6170023</guid>
 
-					<description><![CDATA[Katt Williams follows his bestselling memoir and Netflix special with a fresh stand-up run through more than 25 cities.]]></description>
+					<description><![CDATA[Spotify's layoffs affect about 5% of its workforce, with proposals involving up to 250 more roles in 2027 still under review.]]></description>
 										<content:encoded><![CDATA[
-<p class="wp-block-paragraph"><a href="https://allhiphop.com/tag/katt-williams/">Katt Williams</a> is taking his comedy back to the arena circuit in 2027 after spending part of this fall telling his life story. </p>
+<p class="wp-block-paragraph"><a href="https://allhiphop.com/tag/spotify/">Spotify</a> is cutting about 400 jobs as it reorganizes the business behind a streaming service with 788 million monthly users.</p>
 
 
 
-<p class="wp-block-paragraph">The stand-up comedian <a href="https://www.313presents.com/news/detail/katt-williams-live-detroit-2027">has announced</a> Katt Williams Live, a new tour that&#8217;ll cover more than 25 cities in North America. The first stop listed on his official tour site is February 5 at Brooklyn&#8217;s Barclays Center, followed by Buffalo the next night.</p>
+<p class="wp-block-paragraph">The layoffs announced Wednesday affect roughly 5% of Spotify&#8217;s workforce. Separate proposals could affect as many as 250 more roles in 2027, depending on talks with employee representatives in the countries involved. Spotify told investors it couldn&#8217;t yet estimate when those changes might take effect or what they would cost.</p>
 
 
 
-<p class="wp-block-paragraph">Williams will return to Atlanta&#8217;s State Farm Arena on March 6 and take over Detroit&#8217;s Little Caesars Arena on April 10. The itinerary extends into June, with performances in Chicago, Washington, D.C., Newark, New Jersey, and other cities.</p>
+<p class="wp-block-paragraph">The layoffs follow a quarter in which Spotify added 6 million paying subscribers, bringing its Premium audience to 306 million. Co-CEOs Alex Norström and Gustav Söderström addressed the timing in a <a href="https://newsroom.spotify.com/2026-12-09/an-update-on-december-2026-organizational-changes/">message to employees</a>. &#8220;We know some of you will ask why we are doing this when the business is strong. That strength is why we are acting now.&#8221;</p>
 
 
 
-<p class="wp-block-paragraph">Williams has talked about how the business of comedy can get in the way of performing live. In an <a href="https://allhiphop.com/headlines/exclusive-katt-williams-returns-with-scary-movie-5-says-i-want-my-crown-back/">exclusive interview with AllHipHop</a> while promoting <em>Scary Movie 5</em>, he explained why he had stepped away from the stage and what drew him back.</p>
+<p class="wp-block-paragraph">Before eliminating jobs, Spotify had already reduced its use of contractors, stopped recruiting for some vacancies and cut spending on offices, software and outside suppliers. The executives want more employees working together in cities including Stockholm, São Paulo, New York and Los Angeles. They proposed closing the Netherlands office and shrinking the German engineering operation, while keeping regional programming and support for listeners and artists in both countries.</p>
 
 
 
-<p class="wp-block-paragraph">&#8220;Yea I&#8217;ve been not doing any actual live performances because I got fake promoters out there so I was letting them finish spinning their wheels out there, but this is definitely the &#8216;Summer of Katt Williams,&#8217; I can promise that. They have talked him up again, yet again!&#8221; Williams told AllHipHop.</p>
+<p class="wp-block-paragraph">Roman Wasenmüller will lead the Premium business, bringing subscription pricing and product development under the same executive. Advertising chief Heidi Andersen will report directly to Norström, with commercial sponsorships moving into her division. Revenue from the ad-supported business rose 9% in the third quarter, triple the growth rate in each of the previous two quarters.</p>
 
 
 
-<p class="wp-block-paragraph">&#8220;They gonna give the belt to whoever is standing there with their hand up, you know what I mean? The Hip-Hop fans are smart enough to know that everything that they do, there is an agenda behind what they are doing, they&#8217;re really trying to sell something so it&#8217;s a joy for me to get back to just selling funny,&#8221; Williams told AllHipHop.</p>
+<p class="wp-block-paragraph">The executives also named Nora Wessel to lead the podcast business and Austin Lamon to oversee podcast research and development. In June 2023, Spotify announced <a href="https://allhiphop.com/news/spotify-to-lay-off-200-employees-from-its-podcast-division/">about 200 cuts across podcasting and other functions</a>. That December, then-CEO Daniel Ek announced a broader reduction of about 17% after Spotify expanded in 2020 and 2021, when capital was cheaper.</p>
 
 
 
-<p class="wp-block-paragraph">Atlanta has particular significance in Williams&#8217; history as a touring comic whose audience includes a generation of Hip-Hop listeners. </p>
+<p class="wp-block-paragraph">Workers leaving this time will receive regular pay through December, followed by severance averaging seven months. Spotify expects fourth-quarter charges of roughly $43 million to $49 million, mostly for severance, after accounting for stock awards departing workers will forfeit.</p>
 
 
 
-<p class="wp-block-paragraph">The 2006 Atlanta recording of <em>The Pimp Chronicles Pt. 1</em> even featured two Hip-Hop stars: Snoop Dogg opened the show on film while Lil Jon made a stage appearance.</p>
-
-
-
-<p class="wp-block-paragraph">His film work had already put him in front of that audience four years earlier. Williams played Money Mike in Ice Cube&#8217;s <em>Friday After Next</em> and went on to appear on Nick Cannon&#8217;s <em>Wild &#8216;N Out</em> and voice A Pimp Named Slickback on the animated series <em>The Boondocks</em>.</p>
-
-
-
-<figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
-<iframe loading="lazy" class="youtube-player" title="YouTube video player" width="800" height="450" src="https://www.youtube.com/embed/G7-a9yHGK6w?version=3&#038;rel=1&#038;showsearch=0&#038;showinfo=1&#038;iv_load_policy=1&#038;fs=1&#038;hl=en-US&#038;autohide=2&#038;wmode=transparent" allowfullscreen="true" style="border:0;" sandbox="allow-scripts allow-same-origin allow-popups allow-presentation allow-popups-to-escape-sandbox"></iframe>
-</div></figure>
-
-
-
-<p class="wp-block-paragraph">The comedian spent some of 2026 answering questions about the experiences that shaped the material he performs onstage. Williams published his memoir, <em>Nine Lives, No Wives, and 69 Concubines</em>, on October 20.</p>
-
-
-
-<p class="wp-block-paragraph">Williams explained why he waited until this point in his career to write the book in an interview on former first lady Michelle Obama&#8217;s <em>IMO</em> podcast. &#8220;Because as a comedian, you&#8217;re only guaranteed 15 minutes of fame,&#8221; Williams said, describing his reluctance to reveal everything about himself early in his career.</p>
-
-
-
-<p class="wp-block-paragraph">The Golden Age tour had already wrapped when Williams sat down with Obama and her brother Craig Robinson. The upcoming dates also follow the release of his Netflix special <em>The Last Report</em> in February.</p>
-
-
-
-<p class="wp-block-paragraph">Williams is also pursuing <a href="https://allhiphop.com/news/katt-williams-challenges-hollywoods-limits-on-black-films-as-he-builds-his-own-studio/">his own movie studio in Alabama</a>, where his plans extend beyond comedy into film, television, music and live entertainment.</p>
-
-
-
-<p class="wp-block-paragraph">Tickets for the Detroit stop will go on sale to the general public on December 11 at 10 a.m. local time, following a December 9 presale.</p>
+<p class="wp-block-paragraph">Spotify told <a href="https://www.sec.gov/Archives/edgar/data/1639920/000114036126047437/ef20087389_6k.htm">U.S. securities regulators</a> it expects to reinvest some of the savings next year, including in staff.</p>
 ]]></content:encoded>
 					
-					<wfw:commentRss>https://allhiphop.com/news/katt-williams-hits-arena-circuit-again-with-25-plus-city-tour/feed/</wfw:commentRss>
+					<wfw:commentRss>https://allhiphop.com/news/spotify-layoffs-400-jobs-2027/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
-		<post-id xmlns="com-wordpress:feed-additions:1">6169205</post-id>		<enclosure url="https://allhiphop.com/wp-content/uploads/2024/10/Katt-Williams-1200x675.png" length="1275801" type="image/png" />
-		<media:content url="https://allhiphop.com/wp-content/uploads/2024/10/Katt-Williams-1200x675.png" medium="image" type="image/png" width="1200" height="675" />
-		<media:thumbnail url="https://allhiphop.com/wp-content/uploads/2024/10/Katt-Williams-400x225.png" width="400" height="225" />
-	</item>
-		<item>
-		<title>Jaheim Gets Three Years Of Probation In Georgia Animal Cruelty Case</title>
-		<link>https://allhiphop.com/ahhplus/jaheim-probation-georgia-animal-cruelty/</link>
-					<comments>https://allhiphop.com/ahhplus/jaheim-probation-georgia-animal-cruelty/#respond</comments>
-		
-		<dc:creator><![CDATA[Mike Winslow]]></dc:creator>
-		<pubDate>Thu, 10 Dec 2026 04:45:00 +0000</pubDate>
-				<category><![CDATA[AHHplus]]></category>
-		<category><![CDATA[Hip-Hop News]]></category>
-		<category><![CDATA[Jaheim]]></category>
-		<category><![CDATA[Rap News]]></category>
-		<guid isPermaLink="false">https://allhiphop.com/?p=6170052</guid>
-
-					<description><![CDATA[Jaheim must perform 225 hours of community service and complete an animal rehabilitation course under his Fulton County plea deal.]]></description>
-										<content:encoded><![CDATA[
-<p class="wp-block-paragraph"><a href="https://allhiphop.com/tag/jaheim/">Jaheim</a> will serve three years of probation after a Georgia animal cruelty case involving six dogs found in and around his RV.</p>
-
-
-
-<p class="wp-block-paragraph">The R&amp;B singer pleaded no contest Wednesday to six counts in Fulton County. He received credit for two days he&#8217;d already served and won&#8217;t have to spend additional time in jail.</p>
-
-
-
-<p class="wp-block-paragraph">Jaheim must perform 225 hours of community service and complete the Benchmark Animal Rehabilitative Curriculum. The sentence also included a fine, <a href="https://www.wsbtv.com/news/local/grammy-nominated-rb-singer-jaheim-avoids-prison-time-animal-cruelty-case/C3XGLZXKENFX7ONZMJ3VJENK4I/">WSB-TV&#8217;s Michael Seiden reported</a>.</p>
-
-
-
-<p class="wp-block-paragraph">Animal control first got involved on April 27, 2025, when someone reported a thin, copper-colored dog roaming the parking lot of a Buckhead shopping center. </p>
-
-
-
-<p class="wp-block-paragraph">By the time officers arrived, the dog was tied to the back of an RV, according to an arrest warrant the station obtained. </p>
-
-
-
-<p class="wp-block-paragraph">&#8220;This is private property,&#8221; the warrant quoted Jaheim as telling the officers before they left.</p>
-
-
-
-<p class="wp-block-paragraph">When officers returned the next day, Jaheim told them the dog was 11 months old and that he fed it regularly, according to the warrant.</p>
-
-
-
-<p class="wp-block-paragraph">Once the dog was out of its kennel, officers could see its ribs protruding. They gave Jaheim a written warning and told him they would return for the dog&#8217;s veterinary records.</p>
-
-
-
-<p class="wp-block-paragraph">Animal control received a third complaint on April 29, this time about a white dog seen in poor condition at a gas station where Jaheim had moved his RV. </p>
-
-
-
-<p class="wp-block-paragraph">By the time of <a href="https://allhiphop.com/news/jaheim-arrested-for-animal-cruelty-again/">his May 1 arrest</a>, the investigation covered four pit bull terriers, a French bulldog and a mixed-breed hound. Investigators accused the singer of keeping the six animals in unsanitary conditions without enough food, water or ventilation.</p>
-
-
-
-<p class="wp-block-paragraph">Jaheim, whose hits include &#8220;Just in Case&#8221; and &#8220;Anything,&#8221; was released from custody the day after his arrest. </p>
-
-
-
-<p class="wp-block-paragraph">Later that month, the group RescueMe ATL started a petition named for Taka, one of the six dogs. Rachel Spencer, who met Taka while volunteering at the Fulton County Animal Shelter, was among the people who signed.</p>
-
-
-
-<p class="wp-block-paragraph">The <a href="https://www.change.org/p/justice-for-taka-demand-felony-charges-for-jaheim">petition</a> asked Fulton County prosecutors to file &#8220;felony charges that reflect the cruelty and repeated nature of these crimes.&#8221;</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://allhiphop.com/ahhplus/jaheim-probation-georgia-animal-cruelty/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">6170052</post-id>		<enclosure url="https://allhiphop.com/wp-content/uploads/2025/05/Jaheim-Mugshot-1200x675.jpg" length="33415" type="image/jpeg" />
-		<media:content url="https://allhiphop.com/wp-content/uploads/2025/05/Jaheim-Mugshot-1200x675.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
-		<media:thumbnail url="https://allhiphop.com/wp-content/uploads/2025/05/Jaheim-Mugshot-400x225.jpg" width="400" height="225" />
-	</item>
-		<item>
-		<title>Stephen A. Smith’s “First Take” Suffers Major Ratings Setback</title>
-		<link>https://allhiphop.com/news/stephen-a-smiths-first-take-suffers-major-ratings-setback/</link>
-					<comments>https://allhiphop.com/news/stephen-a-smiths-first-take-suffers-major-ratings-setback/#respond</comments>
-		
-		<dc:creator><![CDATA[Chuck Creekmur (@ChuckCreekmur)]]></dc:creator>
-		<pubDate>Thu, 10 Dec 2026 04:10:51 +0000</pubDate>
-				<category><![CDATA[AHHplus]]></category>
-		<category><![CDATA[News]]></category>
-		<category><![CDATA[Hip-Hop News]]></category>
-		<category><![CDATA[Rap News]]></category>
-		<category><![CDATA[Stephen A. Smith]]></category>
-		<guid isPermaLink="false">https://allhiphop.com/?p=6170295</guid>
-
-					<description><![CDATA[Stephen A. Smith faced mounting competition after four ESPN broadcasts eclipsed his marquee production in November's television audience rankings.]]></description>
-										<content:encoded><![CDATA[
-<p class="wp-block-paragraph"><a href="https://allhiphop.com/tag/stephen-a-smith/" data-type="post_tag" data-id="27791">Stephen A. Smith</a> watched <em>First Take</em> tumble to fifth place among ESPN&#8217;s highest-rated daily programs in November as rival sports shows gained momentum.</p>
-
-
-
-<p class="wp-block-paragraph">The sports television personality&#8217;s flagship debate program was surpassed by <em>Pardon the Interruption</em>, <em>SportsCenter with Scott Van Pelt</em>, the 6 p.m. edition of <em>SportsCenter</em> and <em>NFL Live</em>, according to <a href="https://allhiphop.com/tag/espn/" data-type="post_tag" data-id="10184">ESPN</a>.</p>
-
-
-
-<p class="wp-block-paragraph">Perhaps more concerning was that <em>First Take</em> stood alone as the only daily ESPN program that failed to register year-over-year ratings growth.</p>
-
-
-
-<p class="wp-block-paragraph">Meanwhile, <em>NFL Live</em> recorded the largest year-over-year increase on linear television among ESPN&#8217;s daily programs, climbing 17% over the previous year and overtaking Smith&#8217;s signature show.</p>
-
-
-
-<p class="wp-block-paragraph">The numbers present an interesting contrast for a network that has made Smith one of its most recognizable personalities. His outspoken commentary and fiery exchanges have become synonymous with ESPN&#8217;s approach to sports debate programming.</p>
-
-
-
-<p class="wp-block-paragraph">Yet November&#8217;s figures suggest viewers are increasingly gravitating toward other formats, including traditional sports reporting, football analysis and established commentary programs.</p>
-
-
-
-<p class="wp-block-paragraph">The performance of <em>Pardon the Interruption</em> is particularly noteworthy. The long-running program finished ahead of <em>First Take</em> despite operating with a markedly different approach to sports debate.</p>
-
-
-
-<p class="wp-block-paragraph">The success of two editions of <em><em><a href="https://allhiphop.com/tag/sportscenter/" data-type="post_tag" data-id="27562">SportsCenter</a></em></em> also raises questions about the balance between personality-driven programming and conventional sports journalism.</p>
-
-
-
-<p class="wp-block-paragraph">Football coverage proved especially competitive during November, with <em>NFL Live</em> capitalizing on interest in the NFL season to secure impressive audience growth.</p>
-
-
-
-<p class="wp-block-paragraph">However, a lack of year-over-year growth does not necessarily indicate that <em>First Take</em> experienced a decline in overall viewership. The November rankings alone do not establish a long-term ratings trend.</p>
-
-
-
-<p class="wp-block-paragraph">Smith&#8217;s ratings predicament comes as the sports media landscape undergoes a dramatic transformation. Independent programming from Hip-Hop personalities such as Cam&#8217;ron and Ma$e has created competition outside traditional television, while social media allows audiences to consume the most provocative moments of <em>First Take</em> without watching the entire broadcast.</p>
-
-
-
-<p class="wp-block-paragraph">Smith&#8217;s expansion into political commentary and the departure of familiar on-air personalities have also changed the dynamics surrounding the program. ESPN&#8217;s figures do not establish whether those developments contributed to the show&#8217;s stagnant viewership, but they illustrate an increasingly competitive environment for one of sports television&#8217;s highest-paid personalities.</p>
-
-
-
-<p class="wp-block-paragraph">Smith remains one of the most prominent figures in sports media, but his celebrity status does not guarantee dominance over the network&#8217;s other programming.</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://allhiphop.com/news/stephen-a-smiths-first-take-suffers-major-ratings-setback/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">6170295</post-id>		<enclosure url="https://allhiphop.com/wp-content/uploads/2025/04/Stephen-A.-Smith-1200x675.jpg" length="96431" type="image/jpeg" />
-		<media:content url="https://allhiphop.com/wp-content/uploads/2025/04/Stephen-A.-Smith-1200x675.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
-		<media:thumbnail url="https://allhiphop.com/wp-content/uploads/2025/04/Stephen-A.-Smith-400x225.jpg" width="400" height="225" />
+		<post-id xmlns="com-wordpress:feed-additions:1">6170023</post-id>		<enclosure url="https://allhiphop.com/wp-content/uploads/2025/11/spotify-1200x675.jpg" length="71173" type="image/jpeg" />
+		<media:content url="https://allhiphop.com/wp-content/uploads/2025/11/spotify-1200x675.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
+		<media:thumbnail url="https://allhiphop.com/wp-content/uploads/2025/11/spotify-400x225.jpg" width="400" height="225" />
 	</item>
 	</channel>
 </rss>
