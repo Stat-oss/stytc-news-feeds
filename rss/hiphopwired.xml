@@ -13,7 +13,7 @@
 	<atom:link href="https://hiphopwired.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://hiphopwired.com/</link>
 	<description>The Latest Hip-Hop News, Music and Media &#124; Premier Destination For The Latest On Hip-Hop Culture &#38; Urban Lifestyle.</description>
-	<lastBuildDate>Sat, 26 Dec 2026 18:21:42 +0000</lastBuildDate>
+	<lastBuildDate>Sun, 27 Dec 2026 20:21:32 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -29,6 +29,76 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">184792075</site>	<item>
+		<title>Sony Wants To Reduce Input Lag With Latest PlayStation Controller Patent</title>
+		<link>https://hiphopwired.com/3072210/sony-patent-playstation-controller-feature-details/</link>
+		
+		<dc:creator><![CDATA[Bernard "Beanz" Smalls]]></dc:creator>
+		<pubDate>Sun, 27 Dec 2026 19:05:25 +0000</pubDate>
+				<category><![CDATA[Games]]></category>
+		<category><![CDATA[Gaming]]></category>
+		<category><![CDATA[Tech]]></category>
+		<guid isPermaLink="false">https://hiphopwired.com/?p=3072210</guid>
+
+					<description><![CDATA[Sony is looking into a PlayStation controller system that predicts which button a player is about to press and registers the command early. ]]></description>
+										<content:encoded><![CDATA[
+
+
+<figure class="wp-block-image"><img decoding="async" width="1024" height="683" loading="lazy" alt="HONGKONG-EXHIBITION/CON-CON" class="wp-image-3072211" src="https://hiphopwired.com/wp-content/uploads/sites/43/2026/12/17983966253878.jpg?strip=all&#038;quality=80" srcset="https://hiphopwired.com/wp-content/uploads/sites/43/2026/12/17983966253878.jpg?strip=all&amp;quality=80 1024w, https://hiphopwired.com/wp-content/uploads/sites/43/2026/12/17983966253878.jpg?resize=300%2C200&amp;strip=all&amp;quality=80 300w, https://hiphopwired.com/wp-content/uploads/sites/43/2026/12/17983966253878.jpg?resize=768%2C512&amp;strip=all&amp;quality=80 768w, https://hiphopwired.com/wp-content/uploads/sites/43/2026/12/17983966253878.jpg?resize=180%2C120&amp;strip=all&amp;quality=80 180w, https://hiphopwired.com/wp-content/uploads/sites/43/2026/12/17983966253878.jpg?resize=150%2C100&amp;strip=all&amp;quality=80 150w, https://hiphopwired.com/wp-content/uploads/sites/43/2026/12/17983966253878.jpg?resize=75%2C50&amp;strip=all&amp;quality=80 75w, https://hiphopwired.com/wp-content/uploads/sites/43/2026/12/17983966253878.jpg?resize=720%2C480&amp;strip=all&amp;quality=80 720w, https://hiphopwired.com/wp-content/uploads/sites/43/2026/12/17983966253878.jpg?resize=900%2C600&amp;strip=all&amp;quality=80 900w, https://hiphopwired.com/wp-content/uploads/sites/43/2026/12/17983966253878.jpg?resize=250%2C167&amp;strip=all&amp;quality=80 250w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /><figcaption class="wp-element-caption">Nexpher Images / Sony / PlayStation</figcaption></figure>
+
+
+
+<p class="wp-block-paragraph">According to a report, <a href="https://hiphopwired.com/3064981/sony-playstation-physical-game-production-details/" id="3064981" rel="noreferrer noopener" target="_blank">Sony </a>is looking into a PlayStation controller system that will predict what button a player is about to press and register a command early. </p>
+
+
+
+<p class="wp-block-paragraph"><a href="https://gizmodo.com/playstation-controller-input-prediction-2000856210" rel="noreferrer noopener" target="_blank"><em>Gizmodo</em> reports</a> the feature appears in a patent filed in June 2025 and made public this month; if it works, it could make input lag a thing of the past.</p>
+
+
+
+<p class="wp-block-paragraph">The report breaks down exactly how the controller&#8217;s machine-learning technology will work. </p>
+
+
+
+<p class="wp-block-paragraph">Per <em>Gizmodo</em>: </p>
+
+
+
+<p class="wp-block-paragraph"><em>Some of these magnetic and/or capacitive sensors may detect the proximity of a player’s finger to the button. More than closeness, the sensors could detect the button press over time, and, using some variety of AI neural networks, the controller would essentially register inputs before a button is fully pressed. The AI prediction model would need to be very precise, and so the patent further describes how the model may need to be trained using “online learning techniques to fine-tune prediction accuracy.” </em></p>
+
+
+
+<p class="wp-block-paragraph">Gizmodo&#8217;s report also hints that PlayStation may have a stronger presence in streaming, as this patent is just one of the company&#8217;s latest moves. </p>
+
+
+
+<p class="wp-block-paragraph">Sony just recently launched a new version of its <a href="https://kotaku.com/sony-playstation-portal-japan-only-internal-storage-ps5-streaming-2000754915" rel="noreferrer noopener" target="_blank">PlayStation Portal in Japan</a> that exclusively features built-in storage, but it remains unclear what it will be used for. </p>
+
+
+
+<p class="wp-block-paragraph">If this predictive technology moves forward, it could significantly bolster PlayStation&#8217;s rumored return to the handheld gaming space. </p>
+
+
+
+<p class="wp-block-paragraph">We shall see what PlayStation is cooking very soon.</p>
+
+
+
+<p class="wp-block-paragraph"></p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">3072210</post-id>
+		<media:thumbnail url="https://hiphopwired.com/wp-content/uploads/sites/43/2026/12/17983966253878.jpg?quality=80&#38;strip=all&#38;w=560&#38;crop=0,0,100,320px" />
+		<media:content url="https://hiphopwired.com/wp-content/uploads/sites/43/2026/12/17983966253878.jpg?quality=80&#038;strip=all&#038;w=1024&#038;crop=0,0,100,683px" medium="image">
+			<media:title type="html">HONGKONG-EXHIBITION/CON-CON</media:title>
+		</media:content>
+
+		<media:content url="https://hiphopwired.com/wp-content/uploads/sites/43/2026/12/17983966253878.jpg" medium="image">
+			<media:title type="html">HONGKONG-EXHIBITION/CON-CON</media:title>
+		</media:content>
+	</item>
+		<item>
 		<title>Meek Mill Lets The Choppa Spray On Christmas Day With DJ Akademiks&#8217; Diss Track, &#8220;AK47&#8221;</title>
 		<link>https://hiphopwired.com/3072184/meek-mill-dj-akademiks-christmas-diss-track-ak47-reactions/</link>
 		
@@ -2070,65 +2140,6 @@
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">3071104</post-id>
 		<media:thumbnail url="https://blackamericaweb.com/wp-content/uploads/sites/10/2026/09/17902866400801.png?strip=all&#38;quality=80&#38;w=560&#38;crop=0,0,100,320px" />
-	</item>
-		<item>
-		<title>Big30 Asks Judge To Let Him Out Of Home Detention &#038; Give Him A Curfew In Order To Work</title>
-		<link>https://hiphopwired.com/3070868/big30-asks-judge-to-let-him-out-of-home-detention-give-him-a-curfew-in-order-to-work/</link>
-		
-		<dc:creator><![CDATA[O Mazariego]]></dc:creator>
-		<pubDate>Thu, 17 Dec 2026 15:22:44 +0000</pubDate>
-				<category><![CDATA[Crime]]></category>
-		<category><![CDATA[Hip Hop News]]></category>
-		<category><![CDATA[gucci mane]]></category>
-		<category><![CDATA[Pooh Shiesty]]></category>
-		<guid isPermaLink="false">https://hiphopwired.com/?p=3070868</guid>
-
-					<description><![CDATA[Ever since posting a $100,000 bail this past June for his role in the kidnapping of Gucci Mane, Big30 has been on a strict home detention release and is now asking the court to allow him to get out the crib as he and his other eight co-defendants awaits trial. According to Complex, lawyers for [&#8230;]]]></description>
-										<content:encoded><![CDATA[
-
-
-<figure class="wp-block-image size-large"><img decoding="async" width="1024" height="683" loading="lazy" alt="Celebrities Visit SiriusXM - May 9, 2024" class="wp-image-3071095" src="https://hiphopwired.com/wp-content/uploads/sites/43/2026/12/17975208402443.jpg?w=1024&#038;strip=all&#038;quality=80" srcset="https://hiphopwired.com/wp-content/uploads/sites/43/2026/12/17975208402443.jpg?strip=all&amp;quality=80 1024w, https://hiphopwired.com/wp-content/uploads/sites/43/2026/12/17975208402443.jpg?resize=300%2C200&amp;strip=all&amp;quality=80 300w, https://hiphopwired.com/wp-content/uploads/sites/43/2026/12/17975208402443.jpg?resize=768%2C512&amp;strip=all&amp;quality=80 768w, https://hiphopwired.com/wp-content/uploads/sites/43/2026/12/17975208402443.jpg?resize=180%2C120&amp;strip=all&amp;quality=80 180w, https://hiphopwired.com/wp-content/uploads/sites/43/2026/12/17975208402443.jpg?resize=150%2C100&amp;strip=all&amp;quality=80 150w, https://hiphopwired.com/wp-content/uploads/sites/43/2026/12/17975208402443.jpg?resize=75%2C50&amp;strip=all&amp;quality=80 75w, https://hiphopwired.com/wp-content/uploads/sites/43/2026/12/17975208402443.jpg?resize=720%2C480&amp;strip=all&amp;quality=80 720w, https://hiphopwired.com/wp-content/uploads/sites/43/2026/12/17975208402443.jpg?resize=900%2C600&amp;strip=all&amp;quality=80 900w, https://hiphopwired.com/wp-content/uploads/sites/43/2026/12/17975208402443.jpg?resize=250%2C167&amp;strip=all&amp;quality=80 250w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /><figcaption class="wp-element-caption">Source: Michael Loccisano / Getty</figcaption></figure>
-
-
-
-<p class="wp-block-paragraph">Ever since posting a $100,000 bail this past June for his role in the kidnapping of Gucci Mane, Big30 has been on a strict home detention release and is now asking the court to allow him to get out the crib as he and his other eight co-defendants awaits trial.</p>
-
-
-
-<p class="wp-block-paragraph">According to <strong><em><a target="_blank" href="https://www.complex.com/music/a/jaelaniturnerwilliams/big30-home-detention-curfew-motion">Complex</a></em></strong>, lawyers for Big30 have asked a court to ease up on his home confinement and instead give him an curfew as a condition of his pretrial release. Stating that the Memphis rapper, born Rodney Wright Jr, has complied with his home detention and GPS monitoring since being released this past summer, his legal team is hoping that the court will grant him a little more freedom in order to get back to his music career. Pointing out that Big30 needs this motion in order to get into the studio, attend business meetings and perform at venues, his lawyers are hoping the court gives him a little leeway in order to get back into the swing of things in his rap career.</p>
-
-
-
-<p class="wp-block-paragraph">Per <em>Complex</em>:</p>
-
-
-
-<p class="wp-block-paragraph"><em>In return, Wright has offered what is described as &#8220;narrow, verifiable protocol.&#8221; Before each studio session, the rapper would tell Pretrial Services the studio address in the “approved geographic area,” the date and time, who will be there, how he is getting there and who to contact at his employer. Following each session, he would return home. The rapper’s Pre-Trial Services officer is in favor of the request. On Tuesday (Dec. 15), Big30’s request was referred to United States Magistrate Judge David L. Horan for a decision.</em></p>
-
-
-
-<p class="wp-block-paragraph">Sounds simple enough, though we don&#8217;t know if a court will grant him the request given what he and his co-defendants allegedly did to Gucci Mane earlier this year.</p>
-
-
-
-<p class="wp-block-paragraph">This past January, Big30, Pooh Shiesty and seven other men kidnapped and robbed Gucci Mane at gun point in a recording studio in Dallas, Texas as they forced Gucci to sign papers releasing Pooh Shiesty from his record deal with Mane&#8217;s 1017 Records record label. Not long after that everyone was arrested and have since been awaiting their day in court. Both Big30 and Pooh Shiesty have pleaded not guilty to all charges.</p>
-
-
-
-<p class="wp-block-paragraph">What do y&#8217;all think? Should Big30 be let out of home detention in order to get back into the studio? Let us know your thoughts in the comments section below.</p>
-]]></content:encoded>
-					
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">3070868</post-id>
-		<media:thumbnail url="https://hiphopwired.com/wp-content/uploads/sites/43/2026/12/17975208402443.jpg?quality=80&#38;strip=all&#38;w=560&#38;crop=0,0,100,320px" />
-		<media:content url="https://hiphopwired.com/wp-content/uploads/sites/43/2026/12/17975208402443.jpg?quality=80&#038;strip=all&#038;w=1024&#038;crop=0,0,100,683px" medium="image">
-			<media:title type="html">Celebrities Visit SiriusXM - May 9, 2024</media:title>
-		</media:content>
-
-		<media:content url="https://hiphopwired.com/wp-content/uploads/sites/43/2026/12/17975208402443.jpg?w=1024" medium="image">
-			<media:title type="html">Celebrities Visit SiriusXM - May 9, 2024</media:title>
-		</media:content>
 	</item>
 	</channel>
 </rss>
